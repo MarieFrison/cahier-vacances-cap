@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cahier de vacances 1CAP</title>
+<meta name="claude:search" content="Cahier de vacances interactif de révisions pour une classe de première année de CAP Équipier polyvalent du commerce. Dix chapitres reprennent les scénarios de l'année avec un encadré Je retiens et des exercices auto-corrigés : vocabulaire professionnel, calculs professionnels, mots croisés, tris, associations, mises en ordre, quiz, mots mélangés et mots mêlés. Look de cahier d'écolier sur papier quadrillé, avec couverture, sommaire, étoiles et diplôme final.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap">
+<style>
+/* VOICE: un vrai cahier de vacances : joyeux, rassurant, des exercices d'entraînement bien rangés, corrigés tout de suite.
+   IDEA: le cahier d'été qu'on achète au supermarché, version commerce : couverture, sommaire, pages quadrillées, intercalaires de couleur.
+   PICTURE: la couverture et ses gommettes de chapitre, puis la page Seyès avec sa marge rouge, ses encadrés « Je retiens » et ses exercices numérotés.
+   COLOUR and TYPE: couverture rouge tomate, papier blanc à carreaux bleus, une couleur par chapitre, surligneur jaune ; Comic Sans MS partout (Comic Neue si absente).
+   LAYOUT: couverture pleine largeur, puis une feuille centrée : sommaire, un chapitre par page, bilan à la fin. */
+:root{color-scheme:light dark;--bg:light-dark(#eef0f4,#121019);--paper:light-dark(#ffffff,#1f1c27);--soft:light-dark(#f5f3f8,#2a2633);--ink:light-dark(#1d1a26,#f2eef7);--mut:light-dark(#5f586c,#b8afc4);--line:light-dark(#e2dcea,#3b3446);--grid:light-dark(#dbe6f6,#2a3145);--margin:light-dark(#f3a3a3,#6b3434);--hl:light-dark(#fff3a6,#5a4d10);--red:#e5402a;--mint:#16b38a;--ok:light-dark(#178a55,#5fd39a);--ko:light-dark(#c9302c,#ff8a80);--c:#e5402a;--cs:light-dark(#fde9e5,#3a2220)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;line-height:1.1;margin:0;text-wrap:balance}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+.hand{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.cover{background:var(--red);color:#fff;position:relative;overflow:hidden;padding:clamp(24px,4vw,52px) max(5vw,16px) clamp(28px,4vw,48px)}
+.cover::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 20%,#ffffff22 0 120px,transparent 121px),radial-gradient(circle at 8% 110%,#00000022 0 180px,transparent 181px);pointer-events:none}
+.cin2{position:relative;max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,48px);align-items:center}
+@media(max-width:820px){.cin2{grid-template-columns:1fr}}
+.ribbon{display:inline-block;background:#ffd447;color:#4a2a00;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:600;font-size:15px;padding:5px 14px;border-radius:8px;transform:rotate(-2deg);box-shadow:0 3px 0 #0002}
+.cover h1{font-size:clamp(44px,7.4vw,84px);font-weight:700;line-height:.95;margin-top:14px;letter-spacing:-.01em}
+.cover h1 span{display:block;font-size:.42em;font-weight:600;margin-top:8px;color:#ffe1da}
+.cover .auth{margin:8px 0 0;font-size:16px;color:#ffe1da}.cover .auth b{color:#fff}
+.cover .sub{margin:14px 0 0;max-width:46ch;color:#fff3ef;font-size:17.5px}
+.owner{margin-top:20px;background:#fff;color:#1d1a26;border-radius:14px;padding:12px 16px;max-width:420px;transform:rotate(-1deg);box-shadow:0 6px 0 #0002;display:grid;gap:2px}
+.owner label{font-size:14px;font-weight:800;color:#8a8496}
+.owner input{border:0;border-bottom:2px dashed #c9c3d3;background:none;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-size:26px;padding:2px 0;min-height:44px;color:#1d1a26}
+.owner input:focus-visible{outline:none;border-bottom-color:var(--red)}
+.tot{display:flex;gap:6px;align-items:center;margin-top:14px;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:600;font-size:19px}
+.tot svg{width:24px;height:24px;color:#ffd447}
+.burst{position:absolute;right:max(3vw,10px);top:clamp(12px,3vw,30px);width:118px;height:118px;display:grid;place-items:center;text-align:center;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:700;font-size:15px;line-height:1.05;color:#4a2a00;transform:rotate(12deg);animation:wob 5s ease-in-out infinite;z-index:2}
+.burst svg{position:absolute;inset:0;width:100%;height:100%;color:#ffd447}
+.burst span{position:relative}
+@keyframes wob{50%{transform:rotate(4deg) scale(1.05)}}
+@media(min-width:821px){.stks{padding-top:84px}}
+@media(max-width:820px){.burst{width:92px;height:92px;font-size:12.5px;top:10px}}
+.stks{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:14px}
+.stk{position:relative;border:0;border-radius:22px;background:#fff;color:#1d1a26;padding:14px 12px 12px;display:grid;justify-items:center;gap:4px;text-align:center;transform:rotate(var(--r));box-shadow:0 6px 0 #0000002e;transition:transform .25s;animation:stick .6s cubic-bezier(.3,1.6,.5,1) both}
+.stk:nth-child(2){animation-delay:.08s}.stk:nth-child(3){animation-delay:.16s}.stk:nth-child(4){animation-delay:.24s}.stk:nth-child(5){animation-delay:.32s}.stk:nth-child(6){animation-delay:.4s}.stk:nth-child(7){animation-delay:.48s}
+@keyframes stick{from{transform:scale(.3) rotate(-30deg);opacity:0}}
+.stk:hover{transform:rotate(0) scale(1.05)}
+.sti{width:58px;height:58px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center}
+.sti svg{width:32px;height:32px}
+.stn{position:absolute;left:10px;top:8px;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:700;color:var(--c);font-size:20px}
+.stt{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:600;font-size:15.5px;line-height:1.1}
+.stp{font-size:13px;font-weight:800;color:#77708a}
+.stk .ok{position:absolute;right:-6px;top:-6px;width:30px;height:30px;border-radius:50%;background:var(--mint);color:#fff;display:grid;place-items:center;font-weight:800;border:3px solid #fff;animation:stick .5s both}
+</style>
+<header class="cover" id="top">
+ <div class="burst" aria-hidden="true"><svg viewBox="0 0 100 100"><path fill="currentColor" d="M50 0l8 14 15-7 1 16 16 1-7 15 14 8-14 8 7 15-16 1-1 16-15-7-8 14-8-14-15 7-1-16-16-1 7-15L0 50l14-8-7-15 16-1 1-16 15 7z"/></svg><span>Spécial<br>révisions<br>de Noël</span></div>
+ <div class="cin2">
+  <div>
+   <span class="ribbon">CAP Équipier polyvalent du commerce · 1re année</span>
+   <h1>Cahier de vacances<span>Accueil, réception, rayon, caisse et vocabulaire pro</span></h1>
+   <p class="sub">Dix chapitres pour réviser tout ce que tu as appris depuis septembre, avec des exercices corrigés tout de suite.</p>
+   <p class="auth">Conçu par <b>Mme Marie Frison</b> · Lycée Jean Hanzelet</p>
+   <div class="owner"><label for="nom">Ce cahier appartient à</label><input id="nom" type="text" maxlength="40" autocomplete="given-name" placeholder="ton prénom"></div>
+   <div class="tot"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><span id="tot">0</span>&nbsp;étoiles gagnées</div>
+  </div>
+  <nav class="stks" id="stk" aria-label="Chapitres"></nav>
+ </div>
+</header>
+
+<style>
+.desk{padding:clamp(18px,3vw,36px) max(3vw,10px) 60px}
+.sheet{max-width:1020px;margin:0 auto;background-color:var(--paper);background-image:linear-gradient(90deg,transparent 0 calc(var(--m) - 1px),var(--margin) calc(var(--m) - 1px) calc(var(--m) + 1px),transparent calc(var(--m) + 1px)),linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:100% 100%,24px 24px,24px 24px;--m:clamp(34px,6vw,70px);border-radius:6px 18px 18px 6px;box-shadow:0 1px 2px #0001,0 18px 40px -20px #0004;padding:clamp(22px,3.5vw,40px) clamp(14px,3vw,36px) clamp(30px,4vw,48px) calc(var(--m) + clamp(14px,2.4vw,28px));position:relative;min-height:60vh}
+.sheet::before{content:"";position:absolute;left:clamp(8px,1.6vw,18px);top:20px;bottom:20px;width:12px;background:radial-gradient(circle,var(--bg) 5px,transparent 6px) 0 0/12px 46px repeat-y}
+.crumbs{display:flex;gap:8px;margin-bottom:18px;overflow-x:auto;padding-bottom:4px}
+.crumbs button{flex:none}
+@media(min-width:900px){.crumbs{flex-wrap:wrap}}
+.crumbs button{border:1.5px solid var(--line);background:var(--paper);border-radius:999px;padding:6px 14px;min-height:40px;font-weight:800;font-size:14.5px}
+.crumbs button[aria-current=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.pgno{position:absolute;right:20px;bottom:12px;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-size:20px;color:var(--mut)}
+</style>
+<div class="desk"><nav class="crumbs" id="crumbs" aria-label="Pages du cahier" style="max-width:1020px;margin:0 auto 14px"></nav><main class="sheet" id="app" aria-live="polite"></main></div>
+
+<style>
+/* sommaire */
+.som h2{font-size:clamp(30px,4.4vw,44px);color:var(--red)}
+.som .hand{font-size:22px;color:var(--mut);margin:4px 0 18px}
+.toc{list-style:none;padding:0;margin:0;display:grid;gap:4px}
+.toc button{width:100%;border:0;background:none;padding:10px 6px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;text-align:left;border-radius:12px;transition:background .2s}
+.toc button:hover{background:light-dark(#00000008,#ffffff0d)}
+.toc .nb{width:46px;height:46px;border-radius:12px;background:var(--c);color:#fff;display:grid;place-items:center;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:700;font-size:22px;transform:rotate(-4deg)}
+.toc b{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:600;font-size:21px;display:block;line-height:1.15}
+.toc small{color:var(--mut);font-size:14.5px;display:block}
+.toc .r{display:flex;align-items:center;gap:8px;font-weight:800;font-size:14px;white-space:nowrap}
+.toc .dots{display:none}
+.tamp{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:700;color:var(--c);border:2.5px solid var(--c);border-radius:8px;padding:0 8px;transform:rotate(-8deg);font-size:13.5px}
+.mode{margin-top:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.post{background:var(--hl);color:light-dark(#3d3300,#fff6c8);padding:16px 18px;border-radius:4px;box-shadow:0 8px 14px -10px #0006;transform:rotate(-1.2deg);font-size:15.5px}
+.post:nth-child(2){transform:rotate(1deg);background:light-dark(#d7f5ea,#18382e);color:light-dark(#0d3b2c,#d7f5ea)}
+.post:nth-child(3){transform:rotate(-.6deg);background:light-dark(#fde2ea,#3c1d28);color:light-dark(#4a1024,#fde2ea)}
+.post h3{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-size:24px;font-weight:400;margin-bottom:4px}
+.post ul{margin:0;padding-left:18px}
+/* chapitre */
+.chh{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(12px,2.6vw,24px);align-items:center;margin-bottom:22px}
+.chh .tabk{width:clamp(70px,10vw,96px);aspect-ratio:1;border-radius:22px;background:var(--c);color:#fff;display:grid;place-items:center;transform:rotate(-5deg);box-shadow:0 6px 0 #0002}
+.chh .tabk svg{width:58%;height:58%}
+.chh .k{margin:0;font-weight:800;font-size:14.5px;color:var(--c)}
+.chh h2{font-size:clamp(30px,4.6vw,46px)}
+.chh p.lead{margin:8px 0 0;max-width:68ch}
+@media(max-width:600px){.chh{grid-template-columns:1fr}.chh .tabk{width:64px}}
+.prg{display:flex;gap:10px;align-items:center;margin-top:10px;font-weight:800;font-size:14px;color:var(--mut)}
+.meter{height:12px;border-radius:99px;background:var(--soft);overflow:hidden;flex:1 1 140px;max-width:260px;border:1px solid var(--line)}
+.meter i{display:block;height:100%;width:0;background:var(--c);border-radius:99px;transition:width .5s}
+.memo{position:relative;background:light-dark(#fffbe0,#2c2814);border:2px solid light-dark(#f1df7a,#5e5220);border-radius:6px 22px 6px 22px;padding:18px clamp(14px,2.6vw,24px);margin:0 0 30px}
+.memo h3{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:400;font-size:28px;color:light-dark(#8a6400,#ffd76a);display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.memo h3 svg{width:28px;height:28px}
+.memo dl{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:10px 22px}
+.memo dt{font-weight:800;font-size:15.5px}
+.memo dt mark{background:linear-gradient(transparent 45%,var(--hl) 45%);color:inherit;padding:0 2px}
+.memo dd{margin:2px 0 0;font-size:15.5px}
+.memo::after{content:"";position:absolute;right:26px;top:-12px;width:90px;height:24px;background:light-dark(#ffffffaa,#ffffff22);transform:rotate(4deg);border:1px solid light-dark(#0000000f,#ffffff10)}
+/* exercices */
+.ex{margin:0 0 34px;animation:rise .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}}
+.exh{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin-bottom:6px}
+.exn{background:var(--c);color:#fff;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:600;font-size:16px;padding:4px 12px;border-radius:8px 8px 8px 2px}
+.exh h3{font-size:clamp(21px,2.6vw,25px)}
+.exh .fam{font-size:13px;font-weight:800;color:var(--mut);border:1.5px solid var(--line);border-radius:999px;padding:2px 10px;background:var(--paper)}
+.exh .sc{margin-left:auto}
+.cons{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-size:21px;line-height:1.3;margin:2px 0 12px;display:flex;gap:8px;align-items:flex-start}
+.cons svg{flex:none;width:22px;height:22px;margin-top:3px;color:var(--c)}
+.bx{background:var(--paper);border:1.5px solid var(--line);border-radius:16px;padding:clamp(12px,2.4vw,20px)}
+.st3{display:inline-flex;gap:1px;color:#f2b70c}.st3 svg{width:18px;height:18px}.st3 .off{color:var(--line)}
+.navm{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:12px;padding-top:20px;border-top:2px dashed var(--line)}
+</style>
+
+<style>
+.btn{border:0;border-radius:14px;padding:11px 20px;min-height:46px;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:600;font-size:16.5px;background:var(--c);color:#fff;box-shadow:0 4px 0 #0003;transition:transform .12s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(2px);box-shadow:0 1px 0 #0003}
+.btn.ghost{background:var(--soft);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn[disabled]{opacity:.4;pointer-events:none}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:14px}
+.res{margin-top:14px;border-radius:14px;padding:12px 16px;background:var(--soft);display:flex;gap:14px;align-items:center;flex-wrap:wrap;animation:rise .4s;border:2px dashed var(--c)}
+.res .small{min-height:42px;padding:6px 14px;font-size:15px;margin-left:auto}
+.res .big{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-size:34px;color:var(--c);transform:rotate(-4deg)}
+.res .st3 svg{width:28px;height:28px}
+.shake{animation:shake .4s}@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.good{border-color:var(--ok)!important;background:light-dark(#e5f6ec,#173326)!important}
+.bad{border-color:var(--ko)!important;background:light-dark(#fde6e4,#3a1c1b)!important}
+.exp{font-size:15px;margin-top:6px;color:var(--mut)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:12px}
+.fc{border:0;background:none;padding:0;perspective:900px;min-height:160px;text-align:left}
+.fc .in{position:relative;height:100%;min-height:160px;transition:transform .6s cubic-bezier(.3,1.3,.4,1);transform-style:preserve-3d}
+.fc[aria-pressed=true] .in{transform:rotateY(180deg)}
+.fc .f,.fc .b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+.fc .f{background:var(--paper);border:1.5px solid var(--line);background-image:linear-gradient(var(--c) 0 6px,transparent 6px)}
+.fc .f b{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:600;font-size:20px;line-height:1.15;margin-top:8px}
+.fc .f small{margin-top:auto;font-size:13px;color:var(--mut);font-weight:700}
+.fc .b{background:var(--c);color:#fff;transform:rotateY(180deg);font-size:15.5px;justify-content:center;overflow:auto}
+.mt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:10px 16px}
+.mt .col{display:grid;gap:8px;align-content:start}
+.mi{border:1.5px solid var(--line);background:var(--soft);border-radius:12px;padding:10px 12px;min-height:48px;text-align:left;font-size:15.5px;transition:all .2s;display:flex;gap:8px;align-items:center}
+.mi.t{font-weight:800}
+.mi[aria-pressed=true]{border-color:var(--c);box-shadow:0 0 0 3px var(--cs)}
+.mi.done{border-color:var(--ok);background:light-dark(#e5f6ec,#173326);cursor:default;animation:pop .35s}
+.mi .n{flex:none;width:24px;height:24px;border-radius:50%;background:var(--ok);color:#fff;font-size:13px;font-weight:800;display:none;place-items:center}
+.mi.done .n{display:grid}
+@keyframes pop{50%{transform:scale(1.04)}}
+@media(max-width:620px){.mt{grid-template-columns:1fr}}
+.sr{display:grid;gap:8px}
+.si{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--paper)}
+.si>span{font-weight:600}
+.bins{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-start}
+.bins button{border:1.5px solid var(--line);background:var(--soft);border-radius:999px;padding:6px 12px;min-height:40px;font-size:14px;font-weight:800}
+.bins button[aria-pressed=true]{background:var(--c);border-color:var(--c);color:#fff}
+.ob{display:grid;gap:8px;min-height:60px;padding:10px;border:2px dashed var(--line);border-radius:14px;counter-reset:o}
+.ob:empty::before{content:"Clique sur les étiquettes dans le bon ordre";color:var(--mut);font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-size:19px;align-self:center}
+.op{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.oc{max-width:100%;border:1.5px solid var(--line);background:var(--soft);border-radius:12px;padding:10px 14px;min-height:46px;text-align:left;font-size:15.5px;animation:pop .3s}
+.ob .oc{background:var(--cs);border-color:var(--c);display:flex;gap:10px;align-items:center;counter-increment:o}
+.ob .oc::before{content:counter(o);flex:none;width:28px;height:28px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-weight:800}
+.qz{display:grid;gap:12px}
+.qc{border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--paper)}
+.qc h4{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:800;font-size:17px;line-height:1.4}
+.qn{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-size:19px;color:var(--c)}
+.opts{display:grid;gap:8px;margin-top:10px}
+.opt{border:1.5px solid var(--line);background:var(--soft);border-radius:12px;padding:10px 14px;min-height:46px;text-align:left;font-size:15.5px;display:flex;gap:10px;align-items:center}
+.opt .l{flex:none;width:26px;height:26px;border-radius:8px;background:var(--paper);display:grid;place-items:center;font-weight:800;font-size:13px}
+.opt:hover:not([disabled]){border-color:var(--c)}
+.opt[disabled]{cursor:default}
+.fbox{border:2.5px dashed var(--c);border-radius:14px;padding:10px 16px 12px;margin-bottom:12px;background:var(--paper)}
+.fbox b{display:flex;align-items:center;gap:8px;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:400;font-size:23px;color:var(--c)}
+.fbox b svg{width:22px;height:22px}
+.fbox ul{margin:4px 0 0;padding-left:20px;display:grid;gap:2px}
+.fbox li{font-weight:700;font-size:15.5px}
+.ctx{background:var(--cs);border-radius:14px;padding:12px 16px;margin-bottom:10px}
+.ctx table{border-collapse:collapse;width:100%;font-size:15px;margin-top:8px;background:var(--paper)}
+.ctx th,.ctx td{border:1px solid var(--line);padding:6px 8px;text-align:left}
+.ctx td+td,.ctx th+th{text-align:right;white-space:nowrap}
+.cq{border:1.5px solid var(--line);border-radius:14px;padding:12px 16px;margin-top:10px;background:var(--paper)}
+.cq p{margin:0 0 8px;font-weight:700}
+.cin{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.cin input{width:150px;min-height:46px;border:0;border-bottom:2px dashed var(--mut);border-radius:0;padding:6px 8px;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-size:24px;background:transparent;text-align:right}
+.cin input:focus-visible{outline:none;border-bottom:2px solid var(--c)}
+.cin .u{font-weight:800;color:var(--mut)}
+.cin .small{min-height:44px;padding:8px 14px;font-size:15px}
+.fx{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-size:20px;background:var(--hl);border-radius:8px;padding:6px 12px;margin-top:8px;display:inline-block}
+.an{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.aw{border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--paper)}
+.aw p{margin:0 0 10px}
+.slots,.tiles{display:flex;flex-wrap:wrap;gap:5px}
+.slots{margin-bottom:10px;min-height:44px}
+.tl,.sl{width:38px;height:42px;border-radius:9px;display:grid;place-items:center;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:700;font-size:20px}
+.tl{border:0;background:var(--c);color:#fff;box-shadow:0 3px 0 #0003;transition:transform .15s}
+.tl:hover{transform:translateY(-2px)}
+.tl[disabled]{opacity:.15;box-shadow:none}
+.sl{border:2px dashed var(--line);background:var(--soft)}
+.sl.on{border-style:solid;border-color:var(--c);background:var(--cs);animation:pop .25s}
+.aw .row{margin-top:8px}
+@media(max-width:420px){.tl,.sl{width:31px;height:38px;font-size:17px}}
+.wsw{display:grid;grid-template-columns:minmax(0,auto) minmax(200px,1fr);gap:20px;align-items:start}
+@media(max-width:760px){.wsw{grid-template-columns:1fr}}
+.grid{display:grid;gap:3px;user-select:none;max-width:540px;width:100%}
+.cell{aspect-ratio:1;border:0;border-radius:7px;background:var(--soft);font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:600;font-size:clamp(13px,2.3vw,19px);display:grid;place-items:center;padding:0;transition:background .2s,transform .2s}
+.cell.sel{background:var(--c);color:#fff;transform:scale(1.08)}
+.cell.found{background:var(--mint);color:#fff}
+.wl{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.wl li{padding:6px 12px;border-radius:999px;background:var(--soft);font-weight:800;font-size:15px}
+.wl li.f{background:var(--mint);color:#fff;text-decoration:line-through}
+/* diplôme */
+.dip{border:4px double #e0a800;border-radius:20px;padding:clamp(20px,4vw,40px);background:var(--paper);text-align:center;position:relative}
+.dip h2{font-size:clamp(32px,5vw,48px);color:var(--red)}
+.dip .nm{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-size:clamp(36px,5.4vw,56px);margin:6px 0;line-height:1.1}
+.dip .sig{margin:22px 0 0;font-family:"Comic Sans MS","Comic Relief","Comic Neue",cursive;font-size:22px;line-height:1.2}.dip .sig span{font-size:14px;color:var(--mut)}
+.dip .men{display:inline-block;background:#f2b70c;color:#2a1d00;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:600;padding:6px 18px;border-radius:999px;font-size:18px}
+.bars{display:grid;gap:10px;text-align:left;max-width:640px;margin:22px auto 0}
+.bar{display:grid;grid-template-columns:minmax(110px,230px) minmax(0,1fr) 52px;gap:10px;align-items:center;font-size:15px;font-weight:700}
+.bar .t{height:14px;border-radius:99px;background:var(--soft);overflow:hidden;border:1px solid var(--line)}
+.bar .t i{display:block;height:100%;width:0;border-radius:99px;transition:width 1s cubic-bezier(.2,.8,.2,1)}
+.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.stamps{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:22px}
+.sp{width:92px;height:92px;border-radius:50%;display:grid;place-items:center;text-align:center;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:600;font-size:12px;line-height:1.1;padding:10px;border:3px dashed var(--line);color:var(--mut)}
+.sp.on{border:3px solid var(--c);color:var(--c);transform:rotate(-8deg);animation:thump .5s cubic-bezier(.2,1.8,.4,1) both}
+@keyframes thump{from{transform:scale(1.8) rotate(-30deg);opacity:0}}
+.toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,140px);background:var(--ink);color:var(--paper);padding:12px 18px;border-radius:14px;font-weight:800;z-index:60;transition:transform .35s cubic-bezier(.3,1.4,.5,1);max-width:calc(100% - 32px);display:flex;gap:10px;align-items:center}
+.toast:not(.show){visibility:hidden;transition:transform .35s,visibility 0s .35s}
+.toast.show{transform:translate(-50%,0)}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:70}
+footer{padding:0 max(4vw,16px) 30px;color:var(--mut);font-size:14px;text-align:center}
+</style>
+<style>
+.corbox{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;border:2.5px solid var(--c);background:var(--cs);border-radius:16px;padding:14px 18px;margin:6px 0 10px}
+.corbox b{font-size:20px}.corbox span{flex:1 1 240px}
+.corbox.lock{border-style:dashed;background:var(--soft)}
+.cl{margin:0;padding-left:22px;display:grid;gap:6px;font-size:15.5px}
+.cl .fx{display:block;width:max-content;max-width:100%}
+.errs{border:2px solid var(--ko);background:light-dark(#fde6e4,#3a1c1b);border-radius:12px;padding:10px 16px;margin-bottom:10px}
+.errs ul{margin:4px 0 0;padding-left:20px;font-size:15px}
+.remise{margin-top:26px;border:3px dashed var(--red);border-radius:20px;padding:clamp(16px,3vw,28px);background:var(--paper)}
+.remise h2{color:var(--red);font-size:clamp(26px,3.6vw,34px)}
+.how2{padding-left:22px;margin:10px 0}
+.fields{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.fields label{display:grid;gap:4px;font-weight:800;font-size:15px;flex:1 1 220px}
+.fields input,#ptx{min-height:46px;border:1.5px solid var(--line);border-radius:12px;padding:8px 12px;font-size:17px;background:var(--soft);width:100%}
+.mh{font-size:22px;margin:18px 0 6px;color:var(--mut)}
+.crumbs .pf{margin-left:auto;border-style:dashed}
+.pfh h2{font-size:clamp(30px,4.4vw,42px);color:var(--red)}
+.mtabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.mtabs button{border:1.5px solid var(--line);background:var(--paper);border-radius:999px;padding:8px 16px;min-height:44px;font-weight:800}
+.mtabs button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.pbox{border:1.5px solid var(--line);border-radius:16px;background:var(--paper);padding:clamp(14px,2.6vw,22px);margin-top:18px}
+.pbox h3{font-size:22px;margin-bottom:8px}.pbox h4{margin:14px 0 6px;font-size:18px}
+.pt{border-collapse:collapse;width:100%;font-size:14.5px}
+.pt th,.pt td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.pt th{background:var(--soft);font-size:13.5px}
+.pt td.hc,.hc{background:color-mix(in srgb,var(--h) 32%,var(--paper));text-align:center;font-weight:800;white-space:nowrap}
+.pill{display:inline-block;border-radius:999px;padding:1px 10px}
+.pt .avg td{border-top:2.5px solid var(--ink)}
+.lg{display:inline-block;padding:0 8px;border-radius:6px;background:color-mix(in srgb,var(--h) 32%,var(--paper));font-weight:700}
+.warn{color:var(--ko);font-size:13px;font-weight:800}
+.worst{padding-left:22px;display:grid;gap:10px;margin:0}
+.worst ul{margin:4px 0 0;padding-left:18px;font-size:14.5px}
+.dl2{margin:0;padding-left:16px}
+.up{cursor:pointer}
+</style>
+<style>
+.cww{display:grid;grid-template-columns:minmax(0,auto) minmax(220px,1fr);gap:20px;align-items:start}
+@media(max-width:760px){.cww{grid-template-columns:1fr}}
+.cwg{display:grid;gap:2px;width:100%}
+.cc,.cb{aspect-ratio:1;position:relative;min-width:0}
+.cc{background:var(--paper);border:2px solid var(--ink);border-radius:4px}
+.cc input{width:100%;height:100%;border:0;background:transparent;text-align:center;font-size:clamp(14px,2.6vw,22px);font-weight:700;text-transform:uppercase;padding:0;caret-color:var(--c);min-width:0}
+.cc input:focus-visible{outline:none}.cc:focus-within{box-shadow:0 0 0 3px var(--c);z-index:1}
+.cc.hl{background:var(--cs)}
+.cc.good{background:light-dark(#d9f2e3,#173326)}.cc.bad{background:light-dark(#fde0dd,#3a1c1b)}.cc.rev input{color:var(--ko)}
+.cn{position:absolute;left:2px;top:1px;font-size:10px;font-weight:800;line-height:1;color:var(--mut);pointer-events:none}
+.cwc h4{margin:4px 0 6px;font-size:17px;color:var(--c)}
+.clu{list-style:none;padding:0;margin:0 0 12px;display:grid;gap:4px}
+.clu li{padding:6px 10px;border-radius:10px;cursor:pointer;font-size:15.5px}
+.clu li:hover{background:var(--soft)}.clu li.on{background:var(--cs);box-shadow:inset 3px 0 0 var(--c)}
+.msg{font-weight:700}
+</style>
+<footer>Cahier de vacances · 1CAP EPC · Mme Marie Frison, Lycée Jean Hanzelet · Les entreprises et les chiffres sont fictifs, repris des scénarios de l’année. Tes réponses restent sur cet appareil.</footer>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const IC={
+ star:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg>',
+ bottle:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M10 2h4v4l2 3v12a1 1 0 01-1 1H9a1 1 0 01-1-1V9l2-3z"/><path d="M8 12h8M8 17h8"/></svg>',
+ pop:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 9h14l-2 12H7z"/><path d="M9 9l1 12M15 9l-1 12"/><circle cx="8" cy="6" r="2.4"/><circle cx="12" cy="4.6" r="2.4"/><circle cx="16" cy="6" r="2.4"/></svg>',
+ lock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 018 0v3"/><circle cx="12" cy="15.5" r="1.6" fill="currentColor"/></svg>',
+ film:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="M3 9l16-5 1 3.5L4 12.5zM8 7l2.5 3.5M13 5.5l2.5 3.5"/></svg>',
+ shop:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9M3 9h18v11H3zM7 20v-6h10v6"/><path d="M12 9v5"/></svg>',
+ mic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v4M8 22h8"/></svg>',
+ smile:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9.5h.01M15 9.5h.01"/></svg>',
+ truck:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 6h12v10H2zM14 10h4l3 3v3h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>',
+ shelf:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 3v18M20 3v18M4 9h16M4 15h16M4 21h16"/><rect x="6" y="5" width="3" height="4"/><rect x="11" y="11" width="4" height="4"/><rect x="7" y="17" width="3" height="4"/></svg>',
+ flower:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><circle cx="12" cy="8" r="2.5"/><path d="M12 5.5a2.5 2.5 0 015 0 2.5 2.5 0 01-2.5 2.5M12 5.5a2.5 2.5 0 00-5 0A2.5 2.5 0 009.5 8M9.5 8a2.5 2.5 0 000 5M14.5 8a2.5 2.5 0 010 5M12 10.5V21M12 17c-2-2-5-2-6-1 1 2 4 2 6 1zM12 16c2-2 5-2 6-1-1 2-4 2-6 1z"/></svg>',
+ gift:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="8" width="18" height="5"/><path d="M5 13v8h14v-8M12 8v13M12 8S10 3 7.5 4.5 9 8 12 8zm0 0s2-5 4.5-3.5S15 8 12 8z"/></svg>',
+ cash:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="10" width="18" height="11" rx="2"/><path d="M6 10V5h8v5M8 14h2M12 14h2M16 14h2M8 17h10"/></svg>',
+ moon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 14.5A8 8 0 119.5 4a6.5 6.5 0 0010.5 10.5z"/><path d="M15 4l.6 1.4L17 6l-1.4.6L15 8l-.6-1.4L13 6l1.4-.6z"/></svg>',
+ shield:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M12 7l1.5 3 3.3.5-2.4 2.3.6 3.2-3-1.6-3 1.6.6-3.2-2.4-2.3 3.3-.5z"/></svg>',
+ sleigh:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h3l2 8h9a3 3 0 003-3V9"/><path d="M2 18h16a3 3 0 003-3M7 14v4M15 14v4"/><rect x="10" y="7" width="6" height="5" rx="1"/></svg>',
+ flag:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 21V3M5 4h12l-2.5 4L17 12H5"/></svg>',
+ calc:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15v3M8 18h.01M12 18h.01"/></svg>',
+ pencil:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 20l4-1L19 8l-3-3L5 16z"/><path d="M14 7l3 3"/></svg>',
+ bulb:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2V17h5v-1.1c0-.8.4-1.5 1-2A6 6 0 0012 3z"/></svg>'
+};
+const stars=n=>`<span class="st3" aria-label="${n} étoile${n>1?'s':''} sur 3">${[1,2,3].map(i=>`<span class="${n>=i?'':'off'}">${IC.star}</span>`).join('')}</span>`;
+const FAM={b1:'Bloc 1 · Recevoir et suivre les commandes',b2:'Bloc 2 · Mettre en valeur et approvisionner',b3:'Bloc 3 · Conseiller et accompagner le client',c:'Calculs professionnels'};
+const FAMC={b1:'#2b6cb0',b2:'#c88a00',b3:'#16a06a',c:'#6b3fd4'};
+const TYP={flash:'Vocabulaire',match:'Vocabulaire',sort:'Classement',order:'Remise en ordre',quiz:'QCM',calc:'Calculs professionnels',anag:'Mots mélangés',ws:'Mots mêlés',cw:'Mots croisés'};
+const ESC=[
+{id:'accueil',name:'J’accueille le client',icon:'smile',c:'#7a45f0',cs:'light-dark(#ece5ff,#281d44)',k:'Chapitre 1 · Mission Client',
+ ctx:'Avec Mission Client, tu as appris à bien accueillir un client : en magasin et au téléphone. On révise les bons gestes et les bons mots.',
+ comp:['SBAM','Règle des 4 × 20','Posture','Téléphone','Vouvoiement'],
+ memo:[['Le SBAM','Sourire · Bonjour · Au revoir · Merci'],
+  ['La règle des 4 × 20','20 premières secondes · 20 premiers mots · 20 premiers pas · 20 cm du visage'],
+  ['Une posture ouverte','Debout, souriant, mains visibles, regard disponible.'],
+  ['Au téléphone','Nom du magasin + ton prénom + bonjour. On sourit, ça s’entend !'],
+  ['Vouvoyer','On dit « vous » à tous les clients, même aux jeunes.'],
+  ['Le client « regarde seulement »','« Très bien, je suis au rayon si vous avez besoin. »']],
+ acts:[
+ {t:'flash',n:'Cartes mémo',f:'b3',cons:'Lis le mot, cherche la réponse dans ta tête, puis retourne la carte. Retourne toutes les cartes.',cards:[
+  ['SBAM','Sourire, Bonjour, Au revoir, Merci : les 4 règles de base de l’accueil.'],
+  ['Règle des 4 × 20','Les 20 premières secondes, les 20 premiers mots, les 20 premiers pas, les 20 cm du visage : la première impression.'],
+  ['Posture ouverte','Debout, souriant, mains visibles : le client voit que tu es disponible.'],
+  ['Communication non verbale','Ce que ton corps dit sans parler : sourire, regard, gestes.'],
+  ['Vouvoiement','On dit « vous » à tous les clients.'],
+  ['Prise de contact','Le premier moment avec le client : saluer, sourire, se rendre disponible.'],
+  ['Tenue professionnelle','Une tenue propre et correcte, adaptée au magasin.'],
+  ['Accueil au téléphone','« Magasin …, Inès à votre écoute, bonjour ! »']]},
+ {t:'match',n:'La règle des 4 × 20',f:'b3',cons:'Clique sur un mot à gauche, puis sur sa définition à droite.',pairs:[
+  ['Les 20 premières secondes','La première impression du client'],['Les 20 premiers mots','Une voix claire et douce'],['Les 20 premiers pas','Une allure naturelle, des gestes ouverts'],['Les 20 cm du visage','Un regard franc et un sourire']]},
+ {t:'sort',n:'Bonne ou mauvaise attitude ?',f:'b3',cons:'Le client entre dans le magasin. Est-ce une bonne attitude ?',bins:['Bonne attitude','Mauvaise attitude'],items:[
+  ['Je souris et je dis bonjour',0],['Je continue de regarder mon téléphone',1],['Je reste les bras croisés derrière le comptoir',1],['Je regarde le client dans les yeux',0],
+  ['Je tutoie un client parce qu’il est jeune',1],['Je reste disponible sans le suivre partout',0]],
+  e:'Un bon accueil : sourire, bonjour, regard, et le client se sent libre.'},
+ {t:'quiz',n:'Quiz accueil',f:'b3',qs:[
+  {q:'Un client entre et regarde les rayons. Que fais-tu ?',o:['Je le salue avec le sourire et je le laisse découvrir','Je cours vers lui : « Je peux vous aider ? »','Je continue mon travail sans le regarder'],a:0,e:'On salue tout de suite, puis on approche quand le client cherche du regard ou prend un produit.'},
+  {q:'Le téléphone du magasin sonne. Que dis-tu ?',o:['« Allô ? »','« Magasin Sportland, Inès à votre écoute, bonjour ! »','« Oui, c’est pour quoi ? »'],a:1,e:'Le nom du magasin, ton prénom et une formule de politesse.'},
+  {q:'Le client te dit : « Je regarde seulement. » Tu réponds :',o:['« D’accord, je reste à côté de vous. »','« Très bien, je suis au rayon si vous avez besoin. »','Rien, et tu le suis dans le rayon'],a:1,e:'On respecte son choix et on reste disponible.'},
+  {q:'Une cliente âgée parle doucement et prend son temps. Tu…',o:['parles plus vite pour avancer','t’adaptes : tu parles calmement et tu prends le temps','appelles un collègue'],a:1,e:'On s’adapte au rythme du client.'},
+  {q:'Quelle posture donne confiance ?',o:['Bras croisés','Debout, souriant, mains visibles','Assis, les yeux sur l’écran'],a:1,e:'Le corps parle avant la bouche.'}]},
+ {t:'cw',n:'Mots croisés',f:'b3',cons:'Clique sur une définition ou sur une case, puis écris le mot. Les accents ne comptent pas.',cw:{"W": 11, "H": 9, "words": [{"w": "SOURIRE", "c": "Le S de SBAM", "x": 0, "y": 1, "d": "A", "n": 2}, {"w": "VOUVOIEMENT", "c": "On dit « vous » à tous les clients", "x": 0, "y": 4, "d": "A", "n": 4}, {"w": "REGARD", "c": "Il doit être franc pour accueillir le client", "x": 3, "y": 6, "d": "A", "n": 6}, {"w": "ACCUEIL", "c": "Le premier moment avec le client", "x": 2, "y": 8, "d": "A", "n": 7}, {"w": "BONJOUR", "c": "Le B de SBAM", "x": 1, "y": 0, "d": "D", "n": 1}, {"w": "POSTURE", "c": "La position du corps : elle doit être ouverte", "x": 10, "y": 1, "d": "D", "n": 3}, {"w": "MERCI", "c": "Le M de SBAM", "x": 7, "y": 4, "d": "D", "n": 5}]}},
+ {t:'ws',n:'Mots mêlés',f:'b3',size:12,cons:'Trouve les 7 mots. Touche la première lettre, puis la dernière. À l’horizontale, à la verticale, en diagonale et à l’envers.',words:["SOURIRE", "VOUVOIEMENT", "REGARD", "ACCUEIL", "BONJOUR", "POSTURE", "MERCI"]}
+ ]},
+{id:'reception',name:'Je réceptionne une livraison',icon:'truck',c:'#2b6cb0',cs:'light-dark(#e1edfa,#172a40)',k:'Chapitre 2 · Scénario 2 · Carrefour City',
+ ctx:'Chez Carrefour City à Pont-à-Mousson, tu as suivi une livraison du quai jusqu’à la réserve : préparer, contrôler, signaler une anomalie.',
+ comp:['Documents de livraison','Contrôle quantitatif','Contrôle qualitatif','DLC et DDM','Anomalie','Sécurité'],
+ memo:[['Les 3 documents','Bon de commande (ce qu’on a demandé) · Bon de livraison (ce qui arrive) · Lettre de voiture (le transporteur)'],
+  ['Contrôle quantitatif','Je compte : colis, palettes, produits. Je compare au bon de livraison.'],
+  ['Contrôle qualitatif','Je regarde : état, emballage, dates, température.'],
+  ['DLC et DDM','DLC « à consommer jusqu’au » : on ne dépasse jamais. DDM « de préférence avant » : encore consommable après.'],
+  ['Une anomalie','Je la note sur le bon de livraison et je préviens mon responsable : produit, problème, action.'],
+  ['La sécurité','Chaussures de sécurité et gants (EPI), on ne court pas, on garde les passages libres.']],
+ acts:[
+ {t:'flash',n:'Cartes mémo',f:'b1',cons:'Retourne toutes les cartes.',cards:[
+  ['Bon de commande','Ce que le magasin a demandé au fournisseur.'],['Bon de livraison','Ce que le fournisseur a envoyé. On le compare aux produits reçus.'],['Lettre de voiture','Le document du transporteur : nombre de colis et de palettes.'],
+  ['Contrôle quantitatif','Compter les colis et les produits.'],['Contrôle qualitatif','Vérifier l’état, l’emballage, les dates.'],['DLC','Date limite de consommation : « à consommer jusqu’au ». Après, on jette.'],
+  ['DDM','Date de durabilité minimale : « de préférence avant ». Le produit reste consommable après.'],['Anomalie','Un problème à la livraison : produit manquant, cassé, périmé.'],['EPI','Équipements de protection individuelle : chaussures de sécurité, gants…'],['Transpalette','L’engin pour déplacer les palettes.']]},
+ {t:'order',n:'Les étapes de la réception',f:'b1',cons:'Le camion arrive. Remets les étapes dans le bon ordre.',items:['Préparer la zone et le matériel','Vérifier les documents du transporteur','Compter les colis et les palettes','Contrôler les produits : quantité, état, dates','Noter les anomalies sur le bon de livraison','Prévenir le responsable','Ranger les produits en réserve']},
+ {t:'sort',n:'Je compte ou je regarde ?',f:'b1',cons:'Contrôle quantitatif (je compte) ou qualitatif (je regarde) ?',bins:['Quantitatif','Qualitatif'],items:[
+  ['Compter les cartons',0],['Vérifier que l’emballage n’est pas écrasé',1],['Comparer le nombre de bouteilles au bon de livraison',0],['Regarder la DLC des yaourts',1],['Vérifier que les surgelés sont bien froids',1],['Compter les palettes',0]],
+  e:'Quantitatif = quantité, on compte. Qualitatif = qualité, on regarde.'},
+ {t:'calc',n:'Je contrôle la livraison',f:'c',fx:['Produits manquants = commandés − reçus','Nombre de produits = nombre de cartons × produits par carton','Produits acceptés = reçus − abîmés'],ctx:'Livraison chez Carrefour City.',qs:[
+  {q:'Le bon de livraison indique 24 jus de fruits. Tu en comptes 22. Combien en manque-t-il ?',a:2,u:'jus',tol:.01,x:'24 − 22 = 2 jus manquants : c’est une anomalie à noter.'},
+  {q:'Tu reçois 8 cartons de 6 bouteilles. Combien de bouteilles ?',a:48,u:'bouteilles',tol:.01,x:'8 × 6 = 48 bouteilles'},
+  {q:'3 bouteilles sont cassées. Combien de bouteilles acceptes-tu ?',a:45,u:'bouteilles',tol:.01,x:'48 − 3 = 45 bouteilles'},
+  {q:'Le camion livre 3 palettes de 40 colis. Combien de colis ?',a:120,u:'colis',tol:.01,x:'3 × 40 = 120 colis'}]},
+ {t:'quiz',n:'Quiz réception',f:'b1',qs:[
+  {q:'Un yaourt a une DLC dépassée. Que fais-tu ?',o:['Je le mets en rayon quand même','Je le refuse et je le signale','Je le mange'],a:1,e:'Une DLC dépassée : le produit est impropre à la vente.'},
+  {q:'Il manque 2 jus de fruits. Ton message au responsable :',o:['« Y a un souci. »','« Bonjour, c’est Inès. Il manque 2 jus de fruits sur la livraison. Je l’ai noté sur le bon. »','Je ne dis rien'],a:1,e:'Ton prénom, le produit, le problème, ce que tu as fait.'},
+  {q:'Pour aller près du camion, tu portes :',o:['Des baskets en toile','Des chaussures de sécurité et des gants','Des sandales'],a:1,e:'Ce sont les EPI.'},
+  {q:'Quel document compares-tu aux produits reçus ?',o:['Le bon de livraison','Le ticket de caisse','La carte de fidélité'],a:0,e:'Le bon de livraison dit ce qui a été envoyé.'},
+  {q:'« À consommer de préférence avant le… » est :',o:['Une DLC','Une DDM'],a:1,e:'DDM : le produit reste consommable après la date.'}]},
+ {t:'cw',n:'Mots croisés',f:'b1',cons:'Clique sur une définition ou sur une case, puis écris le mot. Les accents ne comptent pas.',cw:{"W": 8, "H": 12, "words": [{"w": "COLIS", "c": "Un carton livré", "x": 2, "y": 2, "d": "A", "n": 2}, {"w": "ANOMALIE", "c": "Un problème à la livraison", "x": 0, "y": 6, "d": "A", "n": 5}, {"w": "GANTS", "c": "Ils protègent les mains : ce sont des EPI", "x": 2, "y": 10, "d": "A", "n": 6}, {"w": "TRANSPALETTE", "c": "Engin à fourches pour déplacer les palettes", "x": 0, "y": 0, "d": "D", "n": 1}, {"w": "CAMION", "c": "Il apporte la livraison au quai", "x": 2, "y": 2, "d": "D", "n": 2}, {"w": "LIVRAISON", "c": "Les produits arrivent par le camion", "x": 4, "y": 2, "d": "D", "n": 3}, {"w": "PALETTE", "c": "Plateau en bois qui porte les colis", "x": 7, "y": 3, "d": "D", "n": 4}]}},
+ {t:'ws',n:'Mots mêlés',f:'b1',size:13,cons:'Trouve les 7 mots. Touche la première lettre, puis la dernière. À l’horizontale, à la verticale, en diagonale et à l’envers.',words:["COLIS", "ANOMALIE", "GANTS", "TRANSPALETTE", "CAMION", "LIVRAISON", "PALETTE"]}
+ ]},
+{id:'rayon',name:'Je range et je mets en rayon',icon:'shelf',c:'#c88a00',cs:'light-dark(#fff1cc,#3a2f12)',k:'Chapitre 3 · Scénario 2 · Réserve et rayon',
+ ctx:'Après la réception, tu as rangé les produits en réserve puis préparé le réassort. On révise les règles de rangement et de mise en rayon.',
+ comp:['Ranger la réserve','Lourd en bas','Premier entré, premier sorti','Facing','Réassort','Gestes et postures'],
+ memo:[['Ranger la réserve','Par zone et par famille. On ne mélange jamais alimentaire et entretien.'],
+  ['Lourd en bas, léger en haut','Les packs d’eau en bas, les paquets légers en haut.'],
+  ['Premier entré, premier sorti','Les anciens produits devant, les nouveaux derrière. Pour un produit daté : la date la plus proche devant (FEFO).'],
+  ['Faire le facing','Avancer les produits au bord de l’étagère, étiquette face au client.'],
+  ['Produit abîmé ou périmé','Je le retire du rayon et je le signale.'],
+  ['Gestes et postures','Je plie les genoux, dos droit, charge près du corps.']],
+ acts:[
+ {t:'flash',n:'Cartes mémo',f:'b2',cons:'Retourne toutes les cartes.',cards:[
+  ['Réserve','La pièce où l’on stocke les produits avant la mise en rayon.'],['Famille de produits','Des produits qui vont ensemble : boissons, entretien, épicerie…'],['Premier entré, premier sorti','On vend d’abord les produits arrivés en premier (les plus anciens).'],
+  ['Facing','Avancer les produits au bord de l’étagère, bien alignés, face au client.'],['Réassort','Remettre des produits en rayon quand il en manque.'],['Rupture','Il n’y a plus de produit en rayon.'],
+  ['Étiquette prix','Elle doit être sous le bon produit, lisible, avec le bon prix.'],['Produit impropre à la vente','Un produit abîmé ou périmé : on le retire.']]},
+ {t:'sort',n:'Dans quelle zone ?',f:'b1',cons:'Range chaque produit dans la bonne zone de la réserve.',bins:['Épicerie','Froid','Entretien'],items:[
+  ['Paquets de pâtes',0],['Yaourts',1],['Lessive',2],['Café',0],['Beurre',1],['Eau de Javel',2]],
+  e:'On ne mélange jamais alimentaire et entretien. Le frais va tout de suite au froid.'},
+ {t:'order',n:'La mise en rayon',f:'b2',cons:'Tu fais le réassort des yaourts. Remets les étapes dans l’ordre.',items:['Vérifier les dates des produits déjà en rayon','Retirer les produits abîmés ou périmés','Avancer devant les produits à la date la plus proche','Placer les nouveaux produits derrière','Faire le facing','Vérifier l’étiquette prix']},
+ {t:'quiz',n:'Quiz rangement',f:'b2',qs:[
+  {q:'Où ranges-tu les packs d’eau ?',o:['En haut','En bas','Au milieu des allées'],a:1,e:'Lourd en bas, léger en haut.'},
+  {q:'Premier entré, premier sorti veut dire :',o:['On vend d’abord les produits arrivés en premier','On vend d’abord les nouveaux','On vend au hasard'],a:0,e:'Les anciens devant, les nouveaux derrière : moins de produits périmés.'},
+  {q:'Pour soulever un carton lourd :',o:['Je plie les genoux, dos droit','Je me penche en avant, jambes tendues','Je le tire par terre'],a:0,e:'Les jambes travaillent, pas le dos.'},
+  {q:'Tu trouves un paquet ouvert en rayon. Tu…',o:['le laisses','le retires et tu le signales','le caches derrière'],a:1,e:'Un produit abîmé est impropre à la vente.'},
+  {q:'Pendant ton réassort, ton chariot reste :',o:['au milieu de l’allée','sur le côté, le passage libre','devant les caisses'],a:1,e:'Les clients doivent pouvoir passer en sécurité.'}]},
+ {t:'calc',n:'Mes calculs de réassort',f:'c',fx:['Stock final = stock + entrées − sorties','Place dans le rayon = étagères × produits par étagère','À ajouter = place totale − produits déjà en rayon'],ctx:'Rayon des jus de fruits.',qs:[
+  {q:'En réserve : 18 bouteilles. Tu en reçois 24. Tu en mets 30 en rayon. Combien en reste-t-il en réserve ?',a:12,u:'bouteilles',tol:.01,x:'18 + 24 − 30 = 12 bouteilles'},
+  {q:'Le rayon a 5 étagères de 8 bouteilles. Combien de bouteilles en tout quand il est plein ?',a:40,u:'bouteilles',tol:.01,x:'5 × 8 = 40 bouteilles'},
+  {q:'Il reste 13 bouteilles en rayon. Combien dois-tu en ajouter pour le remplir ?',a:27,u:'bouteilles',tol:.01,x:'40 − 13 = 27 bouteilles'}]},
+ {t:'cw',n:'Mots croisés',f:'b2',cons:'Clique sur une définition ou sur une case, puis écris le mot. Les accents ne comptent pas.',cw:{"W": 11, "H": 7, "words": [{"w": "REASSORT", "c": "Remettre des produits en rayon", "x": 0, "y": 0, "d": "A", "n": 1}, {"w": "ETIQUETTE", "c": "Elle montre le prix sous le produit", "x": 0, "y": 3, "d": "A", "n": 4}, {"w": "RAYON", "c": "Où le client prend ses produits", "x": 6, "y": 5, "d": "A", "n": 5}, {"w": "ETAGERE", "c": "Le lourd va sur celle du bas", "x": 0, "y": 6, "d": "A", "n": 6}, {"w": "RESERVE", "c": "On y range avant la mise en rayon", "x": 0, "y": 0, "d": "D", "n": 1}, {"w": "RUPTURE", "c": "Il n’y a plus de produit en rayon", "x": 6, "y": 0, "d": "D", "n": 2}, {"w": "FACING", "c": "Produits avancés au bord, face au client", "x": 10, "y": 1, "d": "D", "n": 3}]}},
+ {t:'ws',n:'Mots mêlés',f:'b2',size:12,cons:'Trouve les 7 mots. Touche la première lettre, puis la dernière. À l’horizontale, à la verticale, en diagonale et à l’envers.',words:["REASSORT", "ETIQUETTE", "RAYON", "ETAGERE", "RESERVE", "RUPTURE", "FACING"]}
+ ]},
+{id:'halloween',name:'La Boutique de Minuit',icon:'moon',c:'#e8590c',cs:'light-dark(#ffe8d6,#3a2416)',k:'Chapitre 4 · Scénario 3 · Opération Halloween',
+ ctx:'À la Boutique de Minuit, tu as reçu la livraison ensorcelée, rangé la réserve hantée, préparé un click & collect, installé le rayon et la tête de gondole, puis accueilli les clients de la nuit. Ton Grimoire du Pro t’a aidé.',
+ comp:['FEFO et FIFO','Conforme ou non conforme','Prix au kilo','Pourcentage de remise','Tête de gondole','Produit en rupture'],
+ memo:[['FEFO','Le produit qui périme le plus tôt se place devant et sort en premier.'],
+  ['FIFO','Le produit entré le premier sort le premier (produits sans date).'],
+  ['Conforme','Correspond exactement à la commande et en bon état. Sinon : non conforme, j’écris une réserve sur le BL.'],
+  ['Le stock','Seuls les produits conformes entrent en stock, pas tout le bon de livraison.'],
+  ['Pourcentage de remise','(prix avant − prix après) ÷ prix avant × 100'],
+  ['Produit en rupture','Je m’excuse et je propose une alternative, ou une commande sur le site avec retrait en magasin.']],
+ acts:[
+ {t:'flash',n:'Le Grimoire du Pro',f:'b1',cons:'Les mots de ton grimoire. Retourne toutes les cartes.',cards:[
+  ['FEFO','First Expired, First Out : le produit qui périme le plus tôt sort en premier.'],['FIFO','First In, First Out : le produit entré le premier sort le premier.'],['Chaîne du froid','Garder les produits frais à la bonne température, sans interruption.'],
+  ['Colisage','Nombre d’unités dans un colis du fournisseur.'],['Conforme','Correspond exactement à la commande et en bon état.'],['Planogramme','Plan qui indique la place exacte de chaque produit dans le rayon.'],
+  ['Linéaire','Longueur de rayon où les produits sont présentés.'],['Produit d’appel','Produit à prix attractif qui attire le client.'],['ILV','Information sur le lieu de vente : panneaux de rayon, fléchage, étiquettes.'],
+  ['Facteurs d’ambiance','Lumière, couleurs, musique, odeurs, décor.'],['Théâtralisation','Mettre en scène les produits autour d’un thème, comme Halloween.'],['Produits complémentaires','Produits qui s’utilisent ensemble : costume + maquillage.']]},
+ {t:'match',n:'Défi du pôle 1',f:'b1',cons:'Le défi de ton grimoire : associe chaque mot à sa définition.',pairs:[
+  ['FEFO','Le produit qui périme le plus tôt sort en premier'],['Réserve (sur le BL)','Remarque écrite avant de signer pour signaler une anomalie'],['Colisage','Nombre d’unités dans un colis du fournisseur'],
+  ['DDM','« À consommer de préférence avant le »'],['Stock de sécurité','Quantité minimale à garder pour éviter la rupture'],['Bon de préparation','Liste des articles à rassembler pour la commande d’un client']]},
+ {t:'match',n:'Défi du pôle 2',f:'b2',cons:'Associe chaque mot à sa définition.',pairs:[
+  ['Planogramme','Plan qui indique la place de chaque produit'],['Facing','Produits identiques visibles de face au premier rang'],['Tête de gondole','Extrémité de rayon très visible'],
+  ['PLV','Affiche ou présentoir publicitaire en magasin'],['Produit d’appel','Produit à prix attractif qui attire le client'],['Réassort','Remettre des produits en rayon']]},
+ {t:'calc',n:'Les étiquettes de Minuit',f:'c',fx:['Prix au kilo = prix ÷ poids en kg','Remise en % = (prix avant − prix après) ÷ prix avant × 100','Prix du lot remisé = prix du lot − (prix du lot × taux ÷ 100)'],ctx:'Tu vérifies les étiquettes du rayon Halloween. Arrondis au centime.',qs:[
+  {q:'Bonbons : 250 g à 2,90 €. Quel est le prix au kilo ?',a:11.6,u:'€ / kg',tol:.011,x:'2,90 ÷ 0,25 = 11,60 € le kilo'},
+  {q:'Guimauves : 150 g à 3,60 €. L’étiquette dit 2,40 €/kg. Quel est le bon prix au kilo ?',a:24,u:'€ / kg',tol:.011,x:'3,60 ÷ 0,15 = 24,00 €/kg : l’étiquette est fausse, on la remplace et on prévient la gérante.'},
+  {q:'Un seau de bonbons passe de 15,90 € à 12,90 €. Quel est le pourcentage de remise (arrondi à l’unité) ?',a:19,u:'%',tol:.6,x:'15,90 − 12,90 = 3,00 € ; 3,00 ÷ 15,90 × 100 ≈ 18,9, soit −19 %'},
+  {q:'Lot costume 19,90 € + maquillage 7,90 € avec −10 %. Quel est le prix du lot ?',a:25.02,u:'€',tol:.011,x:'19,90 + 7,90 = 27,80 € ; 27,80 × 10 ÷ 100 = 2,78 € ; 27,80 − 2,78 = 25,02 €'},
+  {q:'Le rayon contient 4 rangées de 6 sachets. Il en reste 5. Combien de sachets sors-tu de la réserve ?',a:19,u:'sachets',tol:.01,x:'4 × 6 = 24 sachets ; 24 − 5 = 19 sachets'}]},
+ {t:'quiz',n:'Les pièges de Minuit',f:'b1',qs:[
+  {q:'Des packs de 9 kg sont sur l’étagère du haut. Tu…',o:['les laisses','les descends en bas','les mets au milieu de l’allée'],a:1,e:'Lourd en bas : c’est la sécurité.'},
+  {q:'Deux lots de bonbons : DDM 30/11/2026 et DDM 31/03/2027. Lequel mets-tu devant ?',o:['Le 30/11/2026','Le 31/03/2027'],a:0,e:'FEFO : la date la plus proche devant.'},
+  {q:'Pourquoi ne pas ajouter tout le bon de livraison au stock ?',o:['Parce que des produits peuvent être refusés ou cassés','Parce que c’est trop long'],a:0,e:'Seuls les produits conformes entrent en stock, sinon le stock informatique est faux.'},
+  {q:'Un client montre une étiquette fausse en rayon. Que paie-t-il ?',o:['Le prix affiché en rayon','Le prix de la caisse'],a:0,e:'On s’excuse, on remplace l’étiquette et on prévient la gérante.'},
+  {q:'Le costume 8-10 ans est en rupture. Tu proposes…',o:['« Il n’y en a plus, désolé. »','un autre modèle en 8-10 ans, ou la commande sur le site avec retrait en magasin'],a:1,e:'Une alternative ou l’omnicanal : le client ne repart pas les mains vides.'},
+  {q:'Où places-tu les produits phares sur la tête de gondole ?',o:['À hauteur des yeux','Tout en bas'],a:0,e:'C’est le niveau le plus vu par le client.'}]},
+ {t:'cw',n:'Mots croisés',f:'b2',cons:'Clique sur une définition ou sur une case, puis écris le mot. Les accents ne comptent pas.',cw:{"W": 11, "H": 10, "words": [{"w": "AMBIANCE", "c": "Lumière, musique, odeurs : les facteurs d’…", "x": 3, "y": 0, "d": "A", "n": 1}, {"w": "COLISAGE", "c": "Nombre d’unités dans un colis", "x": 0, "y": 2, "d": "A", "n": 3}, {"w": "GONDOLE", "c": "Sa tête est l’extrémité très visible du rayon", "x": 0, "y": 4, "d": "A", "n": 5}, {"w": "PLANOGRAMME", "c": "Plan de la place de chaque produit dans le rayon", "x": 0, "y": 6, "d": "A", "n": 6}, {"w": "FEFO", "c": "Le produit qui périme le plus tôt sort en premier", "x": 1, "y": 9, "d": "A", "n": 7}, {"w": "CONFORME", "c": "Correspond exactement à la commande, en bon état", "x": 9, "y": 0, "d": "D", "n": 2}, {"w": "LINEAIRE", "c": "Longueur de rayon où les produits sont présentés", "x": 2, "y": 2, "d": "D", "n": 4}]}},
+ {t:'ws',n:'Mots mêlés',f:'b2',size:12,cons:'Trouve les 7 mots. Touche la première lettre, puis la dernière. À l’horizontale, à la verticale, en diagonale et à l’envers.',words:["AMBIANCE", "COLISAGE", "GONDOLE", "PLANOGRAMME", "FEFO", "CONFORME", "LINEAIRE"]}
+ ]},
+{id:'lutins',name:'Le Comptoir des Lutins',icon:'sleigh',c:'#0f8a8a',cs:'light-dark(#d6f2f2,#123232)',k:'Chapitre 5 · Scénario 4 · Rush de Noël',
+ ctx:'Au Comptoir des Lutins, Farfadet a tout mélangé ! Tu as contrôlé le camion de l’aube, rangé la réserve, vérifié un click & collect, lutté contre la démarque, fait l’inventaire tournant et passé la dernière commande.',
+ comp:['Anomalies de livraison','Click & collect','Démarque','Inventaire et écarts','Cadencier','Commande fournisseur'],
+ memo:[['Les anomalies','Manquant (moins que prévu) · Excédent (plus que commandé) · Avarie (abîmé au transport) · Erreur de référence (pas le bon produit)'],
+  ['Préparer un click & collect','Bon de préparation → adresse allée-travée-niveau → prélever → contrôler référence, quantité, état → étiqueter → zone de retrait'],
+  ['La démarque','Perte de marchandises, donc d’argent. Connue (casse, périmé) ou inconnue (découverte à l’inventaire).'],
+  ['Écart d’inventaire','Stock compté − stock théorique. Négatif = il manque · positif = en trop.'],
+  ['Quand commander ?','Si stock actuel ≤ stock d’alerte. Quantité = stock maximum − stock actuel.'],
+  ['Montant HT','Quantité × prix d’achat HT']],
+ acts:[
+ {t:'match',n:'Les anomalies du camion',f:'b1',cons:'Associe chaque mot à sa définition.',pairs:[
+  ['Manquant','Moins de produits reçus qu’annoncé'],['Excédent','Plus de produits que commandé'],['Avarie','Produit abîmé pendant le transport'],
+  ['Erreur de référence','Ce n’est pas le bon produit'],['Réserve sur le BL','Remarque précise, datée et signée'],['Litige','Désaccord à régler avec le fournisseur ou le transporteur']]},
+ {t:'order',n:'Préparer un click & collect',f:'b1',cons:'Mme Lambert retire sa commande demain. Remets la procédure dans l’ordre.',items:['Lire le bon de préparation','Aller à l’adresse : allée – travée – niveau','Prélever les articles','Contrôler la référence, la quantité, l’état','Étiqueter le bac : n° de commande et nom du client','Déposer le bac en zone de retrait']},
+ {t:'sort',n:'Démarque connue ou inconnue ?',f:'b2',cons:'Classe chaque perte.',bins:['Connue','Inconnue'],items:[
+  ['Un pot de chocolats cassé, noté dans le registre',0],['Des guirlandes disparues, découvertes à l’inventaire',1],['Des produits périmés retirés et enregistrés',0],
+  ['Un vol que personne n’a vu',1],['Une erreur de saisie découverte au comptage',1],['Un carton écrasé à la livraison, signalé',0]],
+  e:'Connue : on sait tout de suite pourquoi. Inconnue : on la découvre plus tard, à l’inventaire.'},
+ {t:'calc',n:'Inventaire et commande',f:'c',fx:['Écart = stock compté − stock théorique (on garde le signe)','Je commande si stock actuel ≤ stock d’alerte','Quantité à commander = stock maximum − stock actuel','Montant HT = quantité × prix d’achat HT'],ctx:'Inventaire tournant de l’allée B, puis cadencier de Nordlys Distribution.',qs:[
+  {q:'Bougies : stock théorique 12, tu en comptes 10. Quel est l’écart (garde le signe) ?',a:-2,u:'bougies',tol:.01,x:'10 − 12 = −2 : il en manque 2.'},
+  {q:'Boîtes de boules : stock théorique 6, tu en comptes 7. Quel est l’écart ?',a:1,u:'boîte',tol:.01,x:'7 − 6 = +1 : une boîte en trop (erreur de saisie ou mauvais emplacement).'},
+  {q:'Chocolats CHO-AS2 : stock 5, alerte 8, maximum 30. Combien en commandes-tu ?',a:25,u:'boîtes',tol:.01,x:'5 ≤ 8 donc je commande : 30 − 5 = 25'},
+  {q:'Rubans RUB-D05 : stock 6, alerte 6, maximum 25. Combien en commandes-tu ?',a:19,u:'rubans',tol:.01,x:'6 ≤ 6 (égal, donc on commande) : 25 − 6 = 19'},
+  {q:'Les 25 chocolats coûtent 4,20 € HT pièce. Quel est le montant HT ?',a:105,u:'€',tol:.011,x:'25 × 4,20 = 105,00 € HT'}]},
+ {t:'quiz',n:'Quiz des Lutins',f:'b1',qs:[
+  {q:'À qui passes-tu la commande ?',o:['Au fournisseur','Au transporteur'],a:0,e:'Fournisseur ≠ transporteur : le transporteur livre seulement.'},
+  {q:'Pendant l’inventaire tournant, on…',o:['compte une zone à la fois, sans rien déplacer','compte tout le magasin en courant'],a:0,e:'En binôme : l’un compte, l’autre note. On recompte en cas d’écart.'},
+  {q:'Pour atteindre une étagère en hauteur, tu prends…',o:['une chaise','un escabeau'],a:1,e:'Jamais de chaise : c’est la sécurité.'},
+  {q:'Un produit du click & collect manque. Tu…',o:['le remplaces par un autre sans rien dire','préviens ta responsable'],a:1,e:'On ne remplace pas un produit sans l’accord du client.'},
+  {q:'Un moyen de lutter contre le vol :',o:['l’antivol et la caméra','baisser les prix'],a:0,e:'Autres moyens : double contrôle, surveillance des cabines.'},
+  {q:'Les chocolats se rangent…',o:['au sec, à 18 °C maximum, à l’abri de la lumière','près du radiateur'],a:0,e:'On respecte les conditions de conservation.'}]},
+ {t:'cw',n:'Mots croisés',f:'b1',cons:'Clique sur une définition ou sur une case, puis écris le mot. Les accents ne comptent pas.',cw:{"W": 10, "H": 11, "words": [{"w": "DEMARQUE", "c": "Perte de marchandises, donc d’argent", "x": 2, "y": 0, "d": "A", "n": 2}, {"w": "INVENTAIRE", "c": "On compte les produits du magasin", "x": 0, "y": 5, "d": "A", "n": 6}, {"w": "AVARIE", "c": "Produit abîmé pendant le transport", "x": 4, "y": 9, "d": "A", "n": 7}, {"w": "FOURNISSEUR", "c": "On lui passe la commande", "x": 0, "y": 0, "d": "D", "n": 1}, {"w": "EXCEDENT", "c": "Plus de produits que commandé", "x": 3, "y": 0, "d": "D", "n": 3}, {"w": "CADENCIER", "c": "Stocks, ventes et commandes par produit", "x": 9, "y": 2, "d": "D", "n": 4}, {"w": "ECART", "c": "Stock compté moins stock théorique", "x": 6, "y": 3, "d": "D", "n": 5}]}},
+ {t:'ws',n:'Mots mêlés',f:'b1',size:12,cons:'Trouve les 7 mots. Touche la première lettre, puis la dernière. À l’horizontale, à la verticale, en diagonale et à l’envers.',words:["DEMARQUE", "INVENTAIRE", "AVARIE", "FOURNISSEUR", "EXCEDENT", "CADENCIER", "ECART"]}
+ ]},
+{id:'stnicolas',name:'L’opération Saint-Nicolas',icon:'gift',c:'#e5402a',cs:'light-dark(#fde9e5,#3a2220)',k:'Chapitre 6 · Scénario 5 · Saint-Nicolas',
+ ctx:'Pour « La Saint-Nicolas au City » au Carrefour City de Pont-à-Mousson, ta classe a travaillé en 4 pôles : animation (jeu-concours), comptabilité (stock et commandes), marketing (affiche, annonce micro) et commercial (prix au kilo, étiquettes, espace).',
+ comp:['Fiche de stock','Bon de commande fournisseur','Prix au kilo et au litre','Étiquette prix','PLV','Jeu-concours'],
+ memo:[['Stock final','Stock de départ + entrées − sorties'],
+  ['Passer une commande','Je compte le stock réel, je le compare au stock minimum, je calcule la quantité, je remplis le bon, je l’envoie.'],
+  ['Prix au kilo','Prix ÷ poids en kg. 250 g = 0,25 kg.'],
+  ['Prix au litre','Prix ÷ volume en litres. 75 cl = 0,75 L.'],
+  ['L’étiquette prix','Le nom du produit · le prix · le prix au kilo ou au litre. Sous le bon produit.'],
+  ['La PLV','Publicité sur le lieu de vente : affiche, stop-rayon, kakemono, annonce micro.']],
+ acts:[
+ {t:'flash',n:'Cartes mémo',f:'b1',cons:'Retourne toutes les cartes.',cards:[
+  ['Fiche de stock','Elle suit les entrées et les sorties d’un produit.'],['Stock réel','Ce qu’on compte vraiment en rayon et en réserve.'],['Inventaire','Compter tous les produits du magasin.'],
+  ['Bon de commande fournisseur','Le document pour commander au fournisseur.'],['Prix au kilo','Le prix pour 1 kg : il permet de comparer.'],['Prix au litre','Le prix pour 1 L.'],
+  ['Stop-rayon','Petit panneau fixé sur l’étagère pour attirer l’œil.'],['Annonce micro','Message lu au micro pour informer les clients.'],['Règlement du jeu','Les règles écrites d’un jeu-concours : dates, lots, conditions.']]},
+ {t:'match',n:'La PLV et l’affichage',f:'b2',cons:'Clique sur un mot, puis sur sa définition.',pairs:[
+  ['Stop-rayon','Panneau fixé sur l’étagère'],['Affiche','Grand visuel qui annonce l’opération'],['Kakemono','Grande bannière verticale'],['Étiquette prix','Nom, prix et prix au kilo du produit'],['Annonce micro','Message lu pour tous les clients'],['Balisage','Mettre les étiquettes et la PLV aux bons endroits']]},
+ {t:'order',n:'Passer une commande',f:'b1',cons:'Remets les étapes de la commande fournisseur dans l’ordre.',items:['Compter le stock réel','Comparer au stock minimum','Calculer la quantité à commander','Remplir le bon de commande','Transmettre la commande au fournisseur','Suivre la livraison']},
+ {t:'calc',n:'Prix au kilo et stock',f:'c',fx:['Prix au kilo = prix ÷ poids en kg (250 g = 0,25 kg)','Prix au litre = prix ÷ volume en L (75 cl = 0,75 L)','À commander = seuil − stock compté (0 si le stock est égal ou au-dessus)','Total du panier = somme des prix'],ctx:'Les produits lorrains de la Saint-Nicolas au City.',qs:[
+  {q:'Madeleines de Liverdun : 250 g à 3,95 €. Quel est le prix au kilo ?',a:15.8,u:'€ / kg',tol:.011,x:'3,95 ÷ 0,25 = 15,80 €/kg'},
+  {q:'Vinaigre de cidre : 75 cl à 3,49 €. Quel est le prix au litre (arrondi au centime) ?',a:4.65,u:'€ / L',tol:.011,x:'3,49 ÷ 0,75 ≈ 4,65 €/L'},
+  {q:'Madeleines : stock 8, seuil 30. Combien en commander ?',a:22,u:'boîtes',tol:.01,x:'8 est sous le seuil : 30 − 8 = 22'},
+  {q:'Jus de citron : stock 9, seuil 9. Combien en commander ?',a:0,u:'bouteilles',tol:.01,x:'Stock égal au seuil : suffisant, on ne commande pas (c’était le piège !).'},
+  {q:'Panier à gagner : corbeille 2,50 € + madeleines 7,90 € + café 13,99 € + thé 3,99 €. Quel est le total ?',a:28.38,u:'€',tol:.011,x:'2,50 + 7,90 + 13,99 + 3,99 = 28,38 € : sous le budget de 30 €.'}]},
+ {t:'calc',n:'Entraînement prix au kilo',f:'c',fx:['Prix au kilo = prix ÷ poids en kg','Prix au litre = prix ÷ volume en L','Stock final = stock de départ + entrées − sorties'],ctx:'D’autres produits de la Saint-Nicolas.',qs:[
+  {q:'Un sachet de chocolats de 250 g coûte 3,50 €. Quel est le prix au kilo ?',a:14,u:'€ / kg',tol:.011,x:'3,50 ÷ 0,25 = 14,00 € le kilo'},
+  {q:'Un pain d’épices de 400 g coûte 2,80 €. Quel est le prix au kilo ?',a:7,u:'€ / kg',tol:.011,x:'2,80 ÷ 0,4 = 7,00 € le kilo'},
+  {q:'Une bouteille de jus de 75 cl coûte 2,25 €. Quel est le prix au litre ?',a:3,u:'€ / L',tol:.011,x:'2,25 ÷ 0,75 = 3,00 € le litre'},
+  {q:'Stock de départ : 40 sachets. Entrées : 60. Ventes : 85. Quel est le stock final ?',a:15,u:'sachets',tol:.01,x:'40 + 60 − 85 = 15 sachets'},
+  {q:'Le stock minimum est de 30 sachets. Combien faut-il en commander pour revenir à 30 ?',a:15,u:'sachets',tol:.01,x:'30 − 15 = 15 sachets à commander'}]},
+ {t:'quiz',n:'Quiz opération',f:'b2',qs:[
+  {q:'Que doit-il y avoir sur une étiquette prix ?',o:['Le nom, le prix et le prix au kilo','Seulement le prix','Le nom du vendeur'],a:0,e:'Le prix au kilo ou au litre permet au client de comparer.'},
+  {q:'L’étiquette n’est pas sous le bon produit. Tu…',o:['la laisses','la remets à la bonne place et tu préviens si le prix est faux','l’enlèves'],a:1,e:'L’affichage doit être exact.'},
+  {q:'Le règlement d’un jeu-concours indique :',o:['les dates, les lots et les conditions pour participer','le prix des produits','le nom des perdants'],a:0,e:'Le client doit connaître les règles du jeu.'},
+  {q:'Une bonne annonce micro est :',o:['longue et compliquée','courte, claire, avec l’offre et le lieu dans le magasin','criée très fort'],a:1,e:'« Chers clients, retrouvez nos chocolats de Saint-Nicolas en tête de gondole ! »'},
+  {q:'Quel produit est le moins cher au kilo ? A : 14 €/kg · B : 7 €/kg',o:['A','B'],a:1,e:'Le prix au kilo permet de comparer des paquets de poids différents.'},
+  {q:'Étiquette : « Céréales Trésor, 5,49 €, 8,32 €/L ». Quelle est l’erreur ?',o:['Mauvaise unité : c’est €/kg','Aucune erreur'],a:0,e:'Des céréales se vendent au poids : €/kg.'},
+  {q:'Étiquette : « 200 g, 3,99 €, 19,95 €/kg ». Que manque-t-il ?',o:['Le nom du produit','Le prix'],a:0,e:'Nom, prix, prix au kilo : les trois sont obligatoires.'}]},
+ {t:'cw',n:'Mots croisés',f:'b1',cons:'Clique sur une définition ou sur une case, puis écris le mot. Les accents ne comptent pas.',cw:{"W": 7, "H": 10, "words": [{"w": "PANIER", "c": "Le lot à gagner du jeu", "x": 0, "y": 1, "d": "A", "n": 2}, {"w": "SEUIL", "c": "Sous ce niveau, on commande", "x": 0, "y": 3, "d": "A", "n": 4}, {"w": "LITRE", "c": "Unité pour le prix du vinaigre", "x": 2, "y": 8, "d": "A", "n": 6}, {"w": "REGLEMENT", "c": "Les règles écrites du jeu-concours", "x": 4, "y": 0, "d": "D", "n": 1}, {"w": "AFFICHE", "c": "Elle annonce l’opération", "x": 6, "y": 2, "d": "D", "n": 3}, {"w": "STOCK", "c": "Les produits du magasin", "x": 0, "y": 3, "d": "D", "n": 4}, {"w": "KILO", "c": "Prix au … : pour comparer", "x": 2, "y": 6, "d": "D", "n": 5}]}},
+ {t:'ws',n:'Mots mêlés',f:'b1',size:12,cons:'Trouve les 7 mots. Touche la première lettre, puis la dernière. À l’horizontale, à la verticale, en diagonale et à l’envers.',words:["PANIER", "SEUIL", "LITRE", "REGLEMENT", "AFFICHE", "STOCK", "KILO"]}
+ ]},
+{id:'arrosoir',name:'Arrosoir & Compagnie',icon:'flower',c:'#d6336c',cs:'light-dark(#fde2ea,#3c1d28)',k:'Chapitre 7 · Scénario 6 · Noël en fleurs',
+ ctx:'Chez le fleuriste Arrosoir & Compagnie, tu as travaillé dans une équipe : marketing (affiche, vitrine), SAV (réclamations, bon de commande) ou commerciale (accueil, conseil).',
+ comp:['Affiche vitrine','Vitrine','Réclamation','Mail de réponse','Bon de commande','Types de questions'],
+ memo:[['L’affiche vitrine','Nom de la boutique · titre · produit phare + prix · dates · adresse. Titre en gros, 3 couleurs maximum.'],
+  ['La vitrine','Produit phare au centre, à hauteur des yeux · forme en triangle · 3 niveaux · prix visibles · vitrine propre.'],
+  ['Une réclamation en 4 étapes','Écouter sans couper → s’excuser → proposer une solution → remercier.'],
+  ['Le mail de réponse','Objet · formule d’appel · introduction · excuses et solution · remerciement · formule de politesse · signature.'],
+  ['Les questions','Ouverte : le client explique · Fermée : oui ou non · Alternative : le client choisit.'],
+  ['Le bon de commande','Montant = prix × quantité. Total = tous les montants + les services.']],
+ acts:[
+ {t:'flash',n:'Cartes mémo',f:'b3',cons:'Retourne toutes les cartes.',cards:[
+  ['Produit phare','Le produit qu’on met le plus en avant.'],['Affiche vitrine','Elle donne le nom, le produit phare, le prix, les dates et l’adresse.'],['Vitrine en triangle','Le plus haut au centre, les plus petits sur les côtés.'],
+  ['Réclamation','Un client mécontent : produit abîmé, retard…'],['Question ouverte','Le client explique : « Pour quelle occasion ? »'],['Question fermée','Réponse oui ou non : « Souhaitez-vous le faire livrer ? »'],
+  ['Question alternative','Le client choisit : « Des roses ou un bouquet sec ? »'],['Service complémentaire','Un plus pour le client : livraison, carte, emballage cadeau.']]},
+ {t:'sort',n:'Quel type de question ?',f:'b3',cons:'Ouverte, fermée ou alternative ?',bins:['Ouverte','Fermée','Alternative'],items:[
+  ['« Pour quelle occasion souhaitez-vous ce bouquet ? »',0],['« Souhaitez-vous le faire livrer ? »',1],['« Préférez-vous des roses ou un bouquet sec ? »',2],['« Qu’aime offrir votre mari ? »',0],['« C’est pour vous ? »',1],['« Rouge ou blanc ? »',2]],
+  e:'Ouverte : une explication · Fermée : oui ou non · Alternative : un choix.'},
+ {t:'order',n:'Traiter une réclamation',f:'b3',cons:'Mme Lefèvre a reçu une couronne abîmée. Remets les étapes dans l’ordre.',items:['« Je vous écoute, Madame. »','« Nous sommes vraiment désolés. »','« Nous vous livrons une nouvelle couronne avant dimanche. »','« Merci de nous l’avoir signalé. »'],e:'Écouter → s’excuser → proposer une solution → remercier.'},
+ {t:'order',n:'Le mail de réponse',f:'b3',cons:'Remets les parties du mail dans l’ordre.',items:['Objet : Réponse à votre réclamation du 3 décembre','Madame Lefèvre,','Nous faisons suite à votre appel concernant votre couronne.','Nous sommes désolés et nous vous livrons une nouvelle couronne.','Nous vous remercions de votre confiance.','Cordialement,','L’équipe SAV – Arrosoir & Compagnie']},
+ {t:'calc',n:'Le bon de commande',f:'c',fx:['Montant = prix unitaire × quantité','Total = somme des montants + services','Monnaie à rendre = somme donnée − total'],ctx:'Catalogue « Noël en fleurs » : Bouquet Étoile de Noël (petit 25 €, moyen 35 €, grand 55 €) · Bouquet Flocon 48 € · Amaryllis 29 € · Bouquet sec 19 € · Carte 2 € · Livraison Pont-à-Mousson 6 € · Communes voisines 9 €.',qs:[
+  {q:'Mme Girard commande 2 bouquets Étoile de Noël taille moyen. Quel est le montant ?',a:70,u:'€',tol:.011,x:'35 × 2 = 70 €'},
+  {q:'Elle ajoute 1 amaryllis et la livraison à Pont-à-Mousson. Quel est le total ?',a:105,u:'€',tol:.011,x:'70 + 29 + 6 = 105 €'},
+  {q:'M. Lambert prend un Bouquet Flocon, une carte et la livraison dans une commune voisine. Total ?',a:59,u:'€',tol:.011,x:'48 + 2 + 9 = 59 €'},
+  {q:'Clara achète le bouquet sec et paie avec un billet de 20 €. Combien lui rends-tu ?',a:1,u:'€',tol:.011,x:'20 − 19 = 1 €'}]},
+ {t:'quiz',n:'Quiz vitrine et conseil',f:'b2',qs:[
+  {q:'Où places-tu le produit phare dans la vitrine ?',o:['Au centre, à hauteur des yeux','Tout en bas, dans un coin','Derrière les autres produits'],a:0,e:'C’est là que le regard du passant se pose en premier.'},
+  {q:'Combien de couleurs maximum sur l’affiche ?',o:['3','6','Autant qu’on veut'],a:0,e:'Par exemple rouge, vert sapin et doré.'},
+  {q:'Mme Martin est pressée, budget 25 €. Tu proposes :',o:['Le grand bouquet à 55 €','Le petit Bouquet Étoile de Noël à 25 €, prêt à emporter','Rien'],a:1,e:'On respecte le budget et le besoin du client.'},
+  {q:'Sur l’affiche, il manque les dates. C’est :',o:['Pas grave','Un oubli : les dates sont obligatoires'],a:1,e:'Nom, titre, produit + prix, dates, adresse.'},
+  {q:'Une fleur fanée est dans la vitrine. Tu…',o:['la laisses','la retires','la caches'],a:1,e:'Une vitrine propre : aucun produit abîmé.'}]},
+ {t:'cw',n:'Mots croisés',f:'b2',cons:'Clique sur une définition ou sur une case, puis écris le mot. Les accents ne comptent pas.',cw:{"W": 9, "H": 11, "words": [{"w": "SOLUTION", "c": "On la propose au client mécontent", "x": 0, "y": 1, "d": "A", "n": 2}, {"w": "AFFICHE", "c": "Elle donne le produit phare, le prix et les dates", "x": 2, "y": 4, "d": "A", "n": 4}, {"w": "BOUQUET", "c": "Des fleurs assemblées", "x": 0, "y": 6, "d": "A", "n": 5}, {"w": "EXCUSES", "c": "On les présente après avoir écouté le client mécontent", "x": 2, "y": 8, "d": "A", "n": 6}, {"w": "COMMANDE", "c": "Le bon de … : produits, quantités, total", "x": 1, "y": 10, "d": "A", "n": 7}, {"w": "VITRINE", "c": "Ce que le passant voit de la rue", "x": 5, "y": 0, "d": "D", "n": 1}, {"w": "FLEURISTE", "c": "Le métier d’Arrosoir & Compagnie", "x": 8, "y": 2, "d": "D", "n": 3}]}},
+ {t:'ws',n:'Mots mêlés',f:'b2',size:12,cons:'Trouve les 7 mots. Touche la première lettre, puis la dernière. À l’horizontale, à la verticale, en diagonale et à l’envers.',words:["SOLUTION", "AFFICHE", "BOUQUET", "EXCUSES", "COMMANDE", "VITRINE", "FLEURISTE"]}
+ ]},
+{id:'caisse',name:'Je conseille et j’encaisse',icon:'cash',c:'#16a06a',cs:'light-dark(#d8f5ea,#18382e)',k:'Chapitre 8 · Mission Client',
+ ctx:'Toujours avec Mission Client : découvrir le besoin, conseiller, encaisser, dire au revoir et répondre à un client mécontent.',
+ comp:['Questions et écoute','Reformuler','Présenter un produit','Encaisser','Rendre la monnaie','Réclamation'],
+ memo:[['Les étapes de la vente','Accueillir · découvrir le besoin · reformuler · présenter un produit · conclure · encaisser et dire au revoir'],
+  ['L’écoute active','Regarder le client, ne pas couper, hocher la tête, puis reformuler : « Si je comprends bien… »'],
+  ['Présenter un produit','Un atout · ce qu’il apporte au client · une preuve (montrer, faire toucher).'],
+  ['Encaisser','Annoncer le montant · laisser le billet visible · rendre la monnaie à voix haute · donner le ticket.'],
+  ['La carte bancaire','Le code est secret : on ne le regarde pas.'],
+  ['Le client mécontent','Écouter · montrer qu’on comprend · reformuler · solution ou responsable · remercier.']],
+ acts:[
+ {t:'order',n:'Les étapes de la vente',f:'b3',cons:'Remets la vente dans l’ordre, de l’arrivée du client à son départ.',items:['Accueillir le client (SBAM)','Découvrir son besoin avec des questions','Reformuler le besoin','Présenter un ou deux produits','Conclure la vente','Encaisser et dire au revoir']},
+ {t:'order',n:'Encaisser un client',f:'b3',cons:'Le client arrive à la caisse. Remets les étapes dans l’ordre.',items:['Saluer le client avec le sourire','Scanner les articles','Annoncer le montant à payer','Encaisser le paiement','Rendre la monnaie et le ticket','Remercier et dire au revoir']},
+ {t:'sort',n:'À dire ou à éviter ?',f:'b3',cons:'Un client n’est pas content. Quelle phrase dire ?',bins:['À dire','À éviter'],items:[
+  ['« Je m’en occupe. »',0],['« C’est pas mon problème. »',1],['« Calmez-vous ! »',1],['« Je comprends, c’est embêtant. »',0],['« Je vais voir avec mon responsable. »',0],['« Vous l’avez sûrement mal utilisé. »',1]],
+  e:'Pour le client, tu représentes tout le magasin.'},
+ {t:'quiz',n:'Quiz conseil et caisse',f:'b3',qs:[
+  {q:'Quelle est une question ouverte ?',o:['« Vous voulez du noir ? »','« Pour quelle occasion cherchez-vous une tenue ? »','« C’est pour vous ? »'],a:1,e:'Le client répond avec des phrases.'},
+  {q:'Le client dit : « J’ai mal aux genoux avec mes vieilles chaussures de course. » Tu reformules :',o:['« Si je comprends bien, il vous faut des chaussures qui amortissent bien ? »','« Allez voir un médecin. »','« On a des promos. »'],a:0,e:'Reformuler, c’est redire le besoin avec tes mots.'},
+  {q:'Le client achète une télévision. Tu proposes en plus :',o:['Rien','La livraison et l’installation','Un paquet de bonbons'],a:1,e:'Un service utile, lié à l’achat.'},
+  {q:'Le client tape son code de carte. Tu…',o:['regardes pour vérifier','tournes la tête','lui demandes le code'],a:1,e:'Le code est secret.'},
+  {q:'Click & collect : avant de donner le colis, tu vérifies…',o:['rien','le numéro de commande et la pièce d’identité','seulement le prénom'],a:1,e:'C’est la procédure de remise des colis.'},
+  {q:'À la clôture, il manque 10 € dans la caisse. Tu…',o:['mets 10 € de ta poche','recomptes et préviens ton responsable','ne dis rien'],a:1,e:'On compte, on compare, on signale l’écart.'}]},
+ {t:'calc',n:'Je rends la monnaie',f:'c',fx:['Total = somme des prix','Monnaie à rendre = somme donnée − total'],ctx:'Tu es en caisse.',qs:[
+  {q:'Le client paie 13,50 € avec un billet de 20 €. Combien rends-tu ?',a:6.5,u:'€',tol:.011,x:'20 − 13,50 = 6,50 €'},
+  {q:'Le client paie 37,80 € avec un billet de 50 €. Combien rends-tu ?',a:12.2,u:'€',tol:.011,x:'50 − 37,80 = 12,20 €'},
+  {q:'Le client achète 3 articles : 4,99 € ; 2,50 € ; 12,00 €. Quel est le total ?',a:19.49,u:'€',tol:.011,x:'4,99 + 2,50 + 12,00 = 19,49 €'},
+  {q:'Il paie avec un billet de 20 €. Combien rends-tu ?',a:.51,u:'€',tol:.011,x:'20 − 19,49 = 0,51 €'}]},
+ {t:'cw',n:'Mots croisés',f:'b3',cons:'Clique sur une définition ou sur une case, puis écris le mot. Les accents ne comptent pas.',cw:{"W": 10, "H": 7, "words": [{"w": "CAISSE", "c": "Où l’on encaisse", "x": 0, "y": 0, "d": "A", "n": 1}, {"w": "BESOIN", "c": "On le découvre avec des questions", "x": 2, "y": 2, "d": "A", "n": 5}, {"w": "FIDELITE", "c": "La carte qui fait revenir le client", "x": 2, "y": 5, "d": "A", "n": 6}, {"w": "CONSEIL", "c": "On le donne au client", "x": 0, "y": 0, "d": "D", "n": 1}, {"w": "ECOUTE", "c": "Active : on ne coupe pas le client", "x": 5, "y": 0, "d": "D", "n": 2}, {"w": "MONNAIE", "c": "On la rend au client en comptant à voix haute", "x": 7, "y": 0, "d": "D", "n": 3}, {"w": "TICKET", "c": "On le donne avec la monnaie", "x": 9, "y": 1, "d": "D", "n": 4}]}},
+ {t:'ws',n:'Mots mêlés',f:'b3',size:12,cons:'Trouve les 7 mots. Touche la première lettre, puis la dernière. À l’horizontale, à la verticale, en diagonale et à l’envers.',words:["CAISSE", "BESOIN", "FIDELITE", "CONSEIL", "ECOUTE", "MONNAIE", "TICKET"]}
+ ]},
+{id:'academy',name:'Super Commerce Academy',icon:'shield',c:'#5b2bd1',cs:'light-dark(#ebe4fc,#271d44)',k:'Chapitre 9 · Super Commerce Academy',
+ ctx:'Recrue de la Super Commerce Academy, tu as rempli ton passeport de Super-Héros : le Laboratoire du Stock, le Rayon des Héros, le Client Mystère, la fidélisation et l’opération communication. Le Docteur Chaos n’a qu’à bien se tenir !',
+ comp:['Contrôler une livraison','Repérer une anomalie','Préparer les produits','Accueillir en 5 étapes','Répondre aux objections','Fidéliser et communiquer'],
+ memo:[['Les 5 vérifications','Le nombre de produits · l’état des produits · le bon de livraison · les étiquettes · je signale l’anomalie.'],
+  ['Les 5 anomalies','Quantité incorrecte · produit différent · produit abîmé · étiquette incorrecte · date périmée.'],
+  ['Préparer un produit','Vérifier · nettoyer · étiqueter · plier · sécuriser ou emballer.'],
+  ['Accueillir en 5 étapes','Saluer · écouter et questionner · identifier les besoins · conseiller · conclure et remercier.'],
+  ['Une objection','Écouter · reformuler · rassurer · vérifier la satisfaction · conclure positivement.'],
+  ['Fidéliser','Remercier, proposer des avantages, garder le contact, écouter, créer du lien.']],
+ acts:[
+ {t:'order',n:'Les 5 vérifications du Super-Héros',f:'b1',cons:'Mission 1, le Laboratoire du Stock : remets les vérifications d’une livraison dans l’ordre.',items:['Je vérifie le nombre de produits','Je regarde l’état des produits','Je compare avec le bon de livraison','Je vérifie les étiquettes','Je signale une anomalie']},
+ {t:'sort',n:'Quelle anomalie ?',f:'b1',cons:'Le Docteur Chaos a caché des erreurs dans la livraison. Nomme chaque anomalie.',bins:['Quantité incorrecte','Produit différent','Produit abîmé','Étiquette incorrecte','Date périmée'],items:[
+  ['Le bon indique 10 bouteilles, le carton en contient 7',0],['Un tee-shirt bleu au lieu du vert commandé',1],['Une tasse fendue',2],['« T-shirt vert, 12,90 € » mais l’étiquette dit 9,90 €',3],['Une boîte de thon datée du 10/05/2023',4],['5 produits en trop',0]],
+  e:'Quand je repère une anomalie : je ne mets pas le produit en rayon et je préviens mon responsable.'},
+ {t:'calc',n:'Je compte comme un Super-Héros',f:'c',fx:['Écart = quantité reçue − quantité prévue','Négatif : il manque des produits · positif : il y en a trop'],ctx:'Bon de livraison BL-2026-001 de Hero Distribution.',qs:[
+  {q:'Tee-shirts bleus : 8 prévus, tu en comptes 6. Combien en manque-t-il ?',a:2,u:'tee-shirts',tol:.01,x:'8 − 6 = 2 tee-shirts manquants'},
+  {q:'Gourdes inox : 10 prévues, tu en comptes 12. Combien y en a-t-il en trop ?',a:2,u:'gourdes',tol:.01,x:'12 − 10 = 2 gourdes en trop : c’est aussi une anomalie à signaler.'},
+  {q:'Sacs shopping : 6 prévus, 6 reçus, dont 1 déchiré. Combien de sacs sont conformes ?',a:5,u:'sacs',tol:.01,x:'6 − 1 = 5 sacs conformes'}]},
+ {t:'order',n:'Préparer les produits',f:'b2',cons:'Avant la mise en rayon, remets les étapes de préparation dans l’ordre.',items:['Vérifier le produit','Nettoyer ou dépoussiérer','Étiqueter','Plier ou remettre en forme','Sécuriser ou emballer']},
+ {t:'order',n:'L’accueil Super-Héros',f:'b3',cons:'Mission 3, le Client Mystère : remets les 5 étapes de l’accueil dans l’ordre.',items:['Saluer et accueillir le client','Écouter et poser des questions','Identifier les besoins','Conseiller et proposer des produits','Conclure et remercier le client']},
+ {t:'match',n:'Les phrases magiques',f:'b3',cons:'À quelle étape le super-vendeur dit-il cette phrase ?',pairs:[
+  ['Saluer et créer le contact','« Bonjour, bienvenue ! »'],['Découvrir les besoins','« Pour quelle occasion ? »'],['Orienter et proposer','« Je vous propose ceci, cela pourrait vous convenir. »'],['Argumenter et conseiller','« Ce produit est parfait car… »'],['Conclure et prendre congé','« Merci pour votre visite, à bientôt ! »']]},
+ {t:'order',n:'Répondre à une objection',f:'b3',cons:'Le client dit : « C’est trop cher… » Remets les étapes dans l’ordre.',items:['Écouter l’objection jusqu’au bout','Reformuler pour montrer qu’on a compris','Rassurer et apporter une réponse','Vérifier que le client est satisfait','Conclure positivement']},
+ {t:'quiz',n:'Fidéliser et communiquer',f:'b3',qs:[
+  {q:'Un client fidèle, c’est…',o:['un client satisfait qui revient et recommande le magasin','un client qui ne dit jamais rien'],a:0,e:'Un client fidèle = plus d’achats et de recommandations.'},
+  {q:'Le programme de parrainage, c’est :',o:['un avantage quand le client fait venir un ami','une remise pour tout le monde'],a:0,e:'C’est un outil de fidélisation, comme la carte fidélité ou les offres spéciales.'},
+  {q:'« Bonjour M. Martin ! » : tu…',o:['personnalises la relation','fais une erreur'],a:0,e:'Se souvenir du client montre qu’il compte pour toi.'},
+  {q:'Une bonne communication…',o:['attire l’attention, informe, donne envie d’agir','contient beaucoup de texte'],a:0,e:'Un message court, clair et attractif, sur le bon support.'},
+  {q:'Pour annoncer « −20 % sur la collection été », le meilleur support pour les clients du quartier :',o:['une affiche en vitrine et un post sur les réseaux du magasin','un courrier au fournisseur'],a:0,e:'On choisit le support qui touche le plus de clients.'}]},
+ {t:'cw',n:'Mots croisés',f:'b3',cons:'Clique sur une définition ou sur une case, puis écris le mot. Les accents ne comptent pas.',cw:{"W": 10, "H": 13, "words": [{"w": "ANOMALIE", "c": "Le Docteur Chaos en cache dans la livraison", "x": 0, "y": 8, "d": "A", "n": 6}, {"w": "SOURIRE", "c": "Il accompagne chaque accueil de Super-Héros", "x": 3, "y": 11, "d": "A", "n": 7}, {"w": "COMMUNICATION", "c": "Attirer, informer, donner envie d’agir : la mission 5", "x": 0, "y": 0, "d": "D", "n": 1}, {"w": "ETIQUETTE", "c": "Prix, code-barres et nom du produit", "x": 7, "y": 0, "d": "D", "n": 2}, {"w": "OBJECTION", "c": "« C’est trop cher… » est une …", "x": 2, "y": 1, "d": "D", "n": 3}, {"w": "FIDELISATION", "c": "Créer du lien pour que le client revienne", "x": 4, "y": 1, "d": "D", "n": 4}, {"w": "PARRAINAGE", "c": "Programme où un client fidèle fait venir un ami", "x": 9, "y": 2, "d": "D", "n": 5}]}},
+ {t:'ws',n:'Mots mêlés',f:'b3',size:14,cons:'Trouve les 8 mots. Touche la première lettre, puis la dernière. À l’horizontale, à la verticale, en diagonale et à l’envers.',words:["ANOMALIE", "OBJECTION", "PARRAINAGE", "FIDELISATION", "ETIQUETTE", "SOURIRE", "COMMUNICATION", "BADGE"]}
+ ]},
+{id:'defi',name:'Le défi final',icon:'flag',c:'#16b38a',cs:'light-dark(#ddf6ee,#14332a)',k:'Chapitre 10 · Révision finale',
+ ctx:'Dernière page avant ton diplôme : des mots mêlés de toute l’année et un grand quiz qui mélange tous les chapitres.',
+ comp:['Toute l’année'],
+ memo:[['Ta méthode','Relis les encadrés « Je retiens », refais les exercices où tu as moins de 2 étoiles, puis lance le défi.']],
+ acts:[
+ {t:'cw',n:'Les grands mots croisés',f:'b1',cons:'Les mots les plus importants de l’année.',cw:{"W": 13, "H": 10, "words": [{"w": "OMNICANAL", "c": "Magasin, site, appli : tout fonctionne ensemble", "x": 4, "y": 1, "d": "A", "n": 2}, {"w": "ALTERNATIVE", "c": "Autre solution quand le produit manque", "x": 0, "y": 3, "d": "A", "n": 3}, {"w": "SBAM", "c": "Sourire, Bonjour, Au revoir, Merci", "x": 4, "y": 5, "d": "A", "n": 7}, {"w": "REFORMULATION", "c": "Redire avec ses mots ce que le client a dit", "x": 0, "y": 7, "d": "A", "n": 8}, {"w": "DEMARQUE", "c": "Perte de marchandises", "x": 3, "y": 9, "d": "A", "n": 9}, {"w": "INVENTAIRE", "c": "On compte tout le stock", "x": 10, "y": 0, "d": "D", "n": 1}, {"w": "RESERVE", "c": "Remarque écrite sur le BL avant de signer", "x": 4, "y": 3, "d": "D", "n": 4}, {"w": "FACING", "c": "Produits identiques visibles de face", "x": 12, "y": 3, "d": "D", "n": 5}, {"w": "FEFO", "c": "La date la plus proche devant", "x": 2, "y": 5, "d": "D", "n": 6}]}},
+ {t:'ws',n:'Mots mêlés de l’année',f:'b2',size:13,cons:'Trouve les 12 mots. Touche la première lettre, puis la dernière. Les mots peuvent être à l’horizontale, à la verticale, en diagonale et à l’envers.',
+  words:['SBAM','CAISSE','RAYON','STOCK','PALETTE','FACING','VITRINE','CLIENT','LIVRAISON','ETIQUETTE','MONNAIE','RESERVE']},
+ {t:'match',n:'Défi du pôle 3',f:'b3',cons:'Le dernier défi de ton grimoire.',pairs:[['SBAM','Sourire, Bonjour, Au revoir, Merci'],['Reformulation','Redire avec ses mots ce que le client a dit'],['Question ouverte','Question à laquelle on répond librement'],['Alternative','Autre solution quand le produit manque'],['Omnicanal','Plusieurs canaux de vente qui fonctionnent ensemble'],['Prise de congé','Fin de l’échange : remercier et saluer']]},
+ {t:'quiz',n:'Le grand quiz',f:'b3',qs:[
+  {q:'Accueil — Que veut dire le A de SBAM ?',o:['Achat','Au revoir','Attente'],a:1,e:'Sourire, Bonjour, Au revoir, Merci.'},
+  {q:'Réception — Tu compares les produits reçus avec…',o:['le bon de livraison','le ticket de caisse'],a:0,e:'Le bon de livraison dit ce qui a été envoyé.'},
+  {q:'Rayon — Premier entré, premier sorti : les produits arrivés en premier vont…',o:['devant','derrière'],a:0,e:'On les vend en premier.'},
+  {q:'Arrosoir — Après les excuses, dans une réclamation, on…',o:['propose une solution','raccroche'],a:0,e:'Écouter, s’excuser, proposer une solution, remercier.'},
+  {q:'Saint-Nicolas — 250 g de chocolats à 3,50 €. Le prix au kilo est :',o:['14 €','3,50 €','8,75 €'],a:0,e:'3,50 ÷ 0,25 = 14 €'},
+  {q:'Caisse — Sur 20 €, le client doit 13,50 €. Tu rends :',o:['6,50 €','7,50 €'],a:0,e:'20 − 13,50 = 6,50 €'},
+  {q:'Halloween — FEFO : devant, je place le produit…',o:['qui périme le plus tôt','le plus récent'],a:0,e:'First Expired, First Out.'},
+  {q:'Lutins — Stock compté 10, stock théorique 12 : l’écart est…',o:['−2','+2'],a:0,e:'10 − 12 = −2 : il manque 2 produits.'},
+  {q:'Academy — Une tasse fendue dans la livraison est…',o:['un produit abîmé','une date périmée'],a:0,e:'Je ne la mets pas en rayon et je préviens mon responsable.'},
+  {q:'Sécurité — Pour soulever un carton :',o:['je plie les genoux','je me penche, jambes tendues'],a:0,e:'Dos droit, charge près du corps.'}]}
+ ]}
+];
+
+ESC.forEach(e=>e.acts.forEach((a,i)=>a.id=e.id+'-'+i));
+const ALL=ESC.flatMap(e=>e.acts);
+
+/* ======================== ÉTAT ======================== */
+const MAT={pro:'Enseignement professionnel',fr:'Français',ma:'Mathématiques'};
+ESC.forEach(e=>{e.mat=e.mat||'pro'});
+const KEY='cahier-vacances-1cap-v1';
+let S={nom:'',classe:'1CAP',best:{},det:{}};
+try{const r=localStorage.getItem(KEY);if(r){const o=JSON.parse(r);if(o&&typeof o==='object')S={nom:String(o.nom||''),classe:String(o.classe||'1CAP'),best:o.best&&typeof o.best==='object'?o.best:{},det:o.det&&typeof o.det==='object'?o.det:{}};}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuf=a=>{const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
+const st=p=>p==null?0:p>=.9?3:p>=.7?2:p>=.4?1:0;
+const starsOf=id=>S.best[id]==null?0:st(S.best[id]);
+const totStars=()=>ALL.reduce((s,a)=>s+starsOf(a.id),0);
+const escDone=e=>e.acts.every(a=>S.best[a.id]!=null);
+const fr=n=>{const r=Math.round(n*100)/100;return r.toLocaleString('fr-FR',{maximumFractionDigits:2})};
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const slug=s=>(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^A-Za-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,50)||'sans-nom';
+const hsh=t=>{let h=5381;for(let i=0;i<t.length;i++)h=((h<<5)+h+t.charCodeAt(i))>>>0;return h.toString(36)};
+const SEL='cahier-1cap·Frison';
+let prof=false;try{prof=sessionStorage.getItem('cahier-prof-cap')==='1'}catch(e){}
+
+/* ======================== CONFETTIS / TOAST ======================== */
+const cv=$('#fx'),cx=cv.getContext('2d');
+function confetti(){ if(RM) return; cv.width=innerWidth;cv.height=innerHeight;
+ const col=['#e5402a','#16b38a','#f2b70c','#6b3fd4','#E0156C','#0E6E68'];
+ const P=Array.from({length:110},()=>({x:innerWidth/2+(Math.random()-.5)*260,y:innerHeight*.35,vx:(Math.random()-.5)*11,vy:-Math.random()*11-4,s:5+Math.random()*6,c:col[Math.floor(Math.random()*col.length)],r:Math.random()*6,vr:(Math.random()-.5)*.3}));
+ let f=0;const tick=()=>{f++;cx.clearRect(0,0,cv.width,cv.height);P.forEach(p=>{p.vy+=.25;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;cx.fillRect(-p.s/2,-p.s/2,p.s,p.s*.6);cx.restore()});if(f<200)requestAnimationFrame(tick);else cx.clearRect(0,0,cv.width,cv.height)};tick();}
+let tT;function toast(h){const t=$('#toast');t.innerHTML=h;t.classList.add('show');clearTimeout(tT);tT=setTimeout(()=>t.classList.remove('show'),3200)}
+
+function finish(a,p,d){
+ const e=ESC.find(x=>x.acts.includes(a)), wasDone=escDone(e);
+ p=Math.max(0,Math.min(1,p)); const prev=S.best[a.id], old=S.det[a.id]||{n:0};
+ const rec={n:(old.n||0)+1,t:new Date().toLocaleDateString('fr-FR'),d:old.d||[]};
+ if(prev==null||p>=prev){S.best[a.id]=p;rec.d=(d||[]).slice(0,12).map(x=>String(x).slice(0,220))}
+ S.det[a.id]=rec; save();
+ const n=st(p); toast(`${stars(n)} <span>${n===3?'Parfait !':n===2?'Très bien !':n===1?'C’est un début, tu peux recommencer.':'Relis la correction et retente ta chance.'}</span>`);
+ if(n===3) confetti();
+ drawCover(); $('#tot').textContent=totStars();
+ const tab=$(`.exh[data-a="${a.id}"] .sc`); if(tab) tab.innerHTML=stars(starsOf(a.id));
+ const cm=$('#chm'); if(cm){const k=e.acts.filter(x=>S.best[x.id]!=null).length;cm.style.width=k/e.acts.length*100+'%';$('#chn').textContent=`${k} / ${e.acts.length} exercices faits`}
+ if(!wasDone&&escDone(e)){ setTimeout(()=>{toast(`Chapitre « ${esc(e.name)} » terminé : ton corrigé est débloqué !`);confetti();const cb=$('#corbox');if(cb)cb.outerHTML=corBox(e)},1400); }
+ return `<div class="res"><span class="big">${Math.round(p*100)} %</span>${stars(n)}<span>${n===3?'Bravo, c’est maîtrisé.':'Ton meilleur score est gardé. Tu peux recommencer.'}</span><button class="btn ghost small redo" data-redo="${a.id}">Refaire l’exercice</button></div>`;
+}
+
+/* ======================== COUVERTURE ======================== */
+function drawCover(){
+ $('#stk').innerHTML=ESC.map((e,i)=>{const done=escDone(e),n=e.acts.filter(a=>S.best[a.id]!=null).length;
+  return `<button class="stk" data-go="${e.id}" style="--c:${e.c};--r:${[-6,4,-3,7,-5,3,-4,5,-2,6,-5,3][i%12]}deg" aria-label="Chapitre ${i+1} : ${esc(e.name)}"><span class="sti">${IC[e.icon]||IC.star}</span><span class="stn">${i+1}</span><span class="stt">${esc(e.name)}</span><span class="stp">${n}/${e.acts.length}</span>${done?'<span class="ok">✓</span>':''}</button>`}).join('');
+}
+$('#stk').addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g)location.hash=g.dataset.go});
+const nom=$('#nom');nom.value=S.nom;nom.addEventListener('input',()=>{S.nom=nom.value.slice(0,60);save()});
+
+/* ======================== ACTIVITÉS ======================== */
+const LET='ABCDEFG';
+const R={};
+R.flash=(a,el)=>{
+ const seen=new Set();
+ el.innerHTML=`<div class="cards">${a.cards.map((c,i)=>`<button class="fc" aria-pressed="false" data-i="${i}"><div class="in"><div class="f"><b>${esc(c[0])}</b><small>Retourner la carte</small></div><div class="b">${esc(c[1])}</div></div></button>`).join('')}</div>
+ <div class="row"><div class="meter"><i></i></div><span class="cnt">0 / ${a.cards.length}</span><button class="btn ghost shf">Mélanger</button></div><div class="out"></div>`;
+ const upd=()=>{$('.meter i',el).style.width=seen.size/a.cards.length*100+'%';$('.cnt',el).textContent=`${seen.size} / ${a.cards.length}`;if(seen.size===a.cards.length&&!el.dataset.ok){el.dataset.ok=1;$('.out',el).innerHTML=finish(a,1)}};
+ el.addEventListener('click',e=>{const c=e.target.closest('.fc');if(c){const on=c.getAttribute('aria-pressed')!=='true';c.setAttribute('aria-pressed',on);seen.add(+c.dataset.i);upd()}
+  if(e.target.closest('.shf')){const g=$('.cards',el);shuf([...g.children]).forEach(n=>g.appendChild(n))}});
+};
+R.match=(a,el)=>{
+ let sel=null,miss=0,ok=0;const order=shuf(a.pairs.map((_,i)=>i));
+ el.innerHTML=`<div class="mt"><div class="col">${a.pairs.map((p,i)=>`<button class="mi t" data-l="${i}" aria-pressed="false"><span class="n">${i+1}</span>${esc(p[0])}</button>`).join('')}</div>
+ <div class="col">${order.map(i=>`<button class="mi" data-r="${i}"><span class="n"></span>${esc(a.pairs[i][1])}</button>`).join('')}</div></div><div class="out"></div>`;
+ el.addEventListener('click',e=>{const l=e.target.closest('[data-l]'),r=e.target.closest('[data-r]');
+  if(l&&!l.classList.contains('done')){$$('[data-l]',el).forEach(b=>b.setAttribute('aria-pressed','false'));l.setAttribute('aria-pressed','true');sel=l}
+  if(r&&!r.classList.contains('done')){ if(!sel){r.classList.add('shake');setTimeout(()=>r.classList.remove('shake'),400);toast('Choisis d’abord un mot à gauche.');return}
+   if(sel.dataset.l===r.dataset.r){ok++;const n=ok;sel.classList.add('done');r.classList.add('done');sel.setAttribute('aria-pressed','false');$('.n',r).textContent=$('.n',sel).textContent;sel.disabled=r.disabled=true;sel=null;
+    if(ok===a.pairs.length)$('.out',el).innerHTML=finish(a,(a.pairs.length-miss*.5)/a.pairs.length,miss?[`${miss} erreur${miss>1?'s':''} d’association avant de trouver toutes les paires`]:[])}
+   else{miss++;[sel,r].forEach(b=>{b.classList.add('shake','bad');setTimeout(()=>b.classList.remove('shake','bad'),500)})}}});
+};
+R.sort=(a,el)=>{
+ const items=shuf(a.items.map((it,i)=>({t:it[0],b:it[1],i})));const ch={};
+ el.innerHTML=`<div class="sr">${items.map(it=>`<div class="si" data-i="${it.i}"><span>${esc(it.t)}</span><div class="bins">${a.bins.map((b,j)=>`<button data-b="${j}" aria-pressed="false">${esc(b)}</button>`).join('')}</div></div>`).join('')}</div>
+ <div class="row"><button class="btn chk" disabled>Vérifier</button><button class="btn ghost rst">Recommencer</button></div><div class="out"></div>`;
+ el.addEventListener('click',e=>{const b=e.target.closest('[data-b]');
+  if(b&&!el.dataset.checked){const r=b.closest('.si');$$('[data-b]',r).forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');ch[r.dataset.i]=+b.dataset.b;$('.chk',el).disabled=Object.keys(ch).length<a.items.length}
+  if(e.target.closest('.chk')){el.dataset.checked=1;let g=0;const d=[];$$('.si',el).forEach(r=>{const it=a.items[r.dataset.i],ok=ch[r.dataset.i]===it[1];if(ok)g++;else d.push(`${it[0]} → ${a.bins[ch[r.dataset.i]]} (attendu : ${a.bins[it[1]]})`);r.classList.add(ok?'good':'bad');if(!ok)r.insertAdjacentHTML('beforeend',`<div class="exp">Réponse : ${esc(a.bins[it[1]])}</div>`)});
+   $('.chk',el).disabled=true;$('.out',el).innerHTML=finish(a,g/a.items.length,d)+(a.e?`<p class="exp">${esc(a.e)}</p>`:'')}
+  if(e.target.closest('.rst')){el.dataset.checked='';el.replaceWith(el=el.cloneNode(false));R.sort(a,el)}});
+};
+R.order=(a,el)=>{
+ el.innerHTML=`<div class="ob"></div><div class="op">${(()=>{let o;do{o=shuf(a.items.map((t,i)=>i))}while(o.every((v,i)=>v===i));return o})().map(i=>`<button class="oc" data-o="${i}">${esc(a.items[i])}</button>`).join('')}</div>
+ <div class="row"><button class="btn chk" disabled>Vérifier</button><button class="btn ghost rst">Recommencer</button></div><div class="out"></div>`;
+ const ob=$('.ob',el),op=$('.op',el);
+ el.addEventListener('click',e=>{const c=e.target.closest('.oc');
+  if(c&&!el.dataset.checked){(c.parentElement===op?ob:op).appendChild(c);$('.chk',el).disabled=ob.children.length<a.items.length}
+  if(e.target.closest('.chk')){el.dataset.checked=1;let g=0;[...ob.children].forEach((c,i)=>{const ok=+c.dataset.o===i;if(ok)g++;c.classList.add(ok?'good':'bad')});
+   $('.chk',el).disabled=true;$('.out',el).innerHTML=finish(a,g/a.items.length,g<a.items.length?['Ordre donné : '+[...ob.children].map(c=>+c.dataset.o+1).join(' – ')+' (attendu : '+a.items.map((t,i)=>i+1).join(' – ')+')']:[])+(g<a.items.length?`<p class="exp"><b>Le bon ordre :</b> ${a.items.map((t,i)=>`${i+1}. ${esc(t)}`).join(' · ')}</p>`:'')+(a.e?`<p class="exp">${esc(a.e)}</p>`:'')}
+  if(e.target.closest('.rst')){el.dataset.checked='';el.replaceWith(el=el.cloneNode(false));R.order(a,el)}});
+};
+R.quiz=(a,el)=>{
+ let done=0,g=0;const d=[];
+ el.innerHTML=`<div class="qz">${a.qs.map((q,i)=>`<div class="qc" data-q="${i}"><div class="qn">Question ${i+1} sur ${a.qs.length}</div><h4>${esc(q.q)}</h4><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-j="${j}"><span class="l">${LET[j]}</span>${esc(o)}</button>`).join('')}</div></div>`).join('')}</div><div class="out"></div>`;
+ el.addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b||b.disabled)return;const c=b.closest('.qc'),q=a.qs[c.dataset.q],j=+b.dataset.j;
+  $$('.opt',c).forEach(x=>x.disabled=true);const ok=j===q.a;if(ok)g++;else d.push(`${q.q} → ${q.o[j]} (attendu : ${q.o[q.a]})`);done++;
+  b.classList.add(ok?'good':'bad');if(!ok){b.classList.add('shake');$$('.opt',c)[q.a].classList.add('good')}
+  c.insertAdjacentHTML('beforeend',`<p class="exp"><b>${ok?'Exact.':'Pas tout à fait.'}</b> ${esc(q.e)}</p>`);
+  if(done===a.qs.length)$('.out',el).innerHTML=finish(a,g/a.qs.length,d)});
+};
+const num=s=>{const t=String(s).replace(/[\s\u00a0\u202f€%]/g,'').replace(/[−–]/g,'-').replace(/^\+/,'').replace(',','.');if(!/^-?\d*\.?\d+$/.test(t))return null;return parseFloat(t)};
+R.calc=(a,el)=>{
+ const first={},fv={};let ans=0;
+ const cd=()=>a.qs.map((q,i)=>first[i]?null:`${q.q} → ${fv[i]==null?'solution affichée sans réponse':fv[i].toLocaleString('fr-FR')+' '+q.u} (attendu : ${(Math.round(q.a*100)/100).toLocaleString('fr-FR')} ${q.u})`).filter(Boolean);
+ const tb=a.table?`<div class="scroll"><table><thead><tr>${a.table.h.map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${a.table.r.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`:'';
+ const fb=a.fx?`<div class="fbox"><b>${IC.calc} Les formules utiles</b><ul>${a.fx.map(f=>`<li>${esc(f)}</li>`).join('')}</ul></div>`:'';
+ el.innerHTML=`${fb}<div class="ctx">${esc(a.ctx)}${tb}</div>${a.qs.map((q,i)=>`<div class="cq" data-q="${i}"><p>${i+1}. ${esc(q.q)}</p><div class="cin"><input inputmode="decimal" aria-label="Réponse ${i+1}" autocomplete="off"><span class="u">${esc(q.u)}</span><button class="btn small ok">Vérifier</button><button class="btn ghost small sol" hidden>Voir la solution</button></div><div class="fb"></div></div>`).join('')}<div class="out"></div>`;
+ const check=c=>{const i=c.dataset.q,q=a.qs[i],inp=$('input',c),v=num(inp.value);
+  if(v==null){$('.fb',c).innerHTML='<p class="exp">Écris un nombre, par exemple 12,5.</p>';return}
+  const ok=Math.abs(v-q.a)<=q.tol;
+  if(first[i]==null){first[i]=ok;fv[i]=v;ans++}
+  c.classList.remove('good','bad');void c.offsetWidth;c.classList.add(ok?'good':'bad');if(!ok)c.classList.add('shake');setTimeout(()=>c.classList.remove('shake'),400);
+  if(ok){inp.disabled=true;$('.ok',c).disabled=true;$('.sol',c).hidden=true;$('.fb',c).innerHTML=`<div class="fx">${esc(q.x)}</div>`}
+  else{$('.sol',c).hidden=false;$('.fb',c).innerHTML='<p class="exp">Pas encore. Vérifie ton calcul et réessaie (seul le premier essai compte pour les étoiles).</p>'}
+  if(ans===a.qs.length&&!el.dataset.ok){el.dataset.ok=1;$('.out',el).innerHTML=finish(a,Object.values(first).filter(Boolean).length/a.qs.length,cd())}};
+ el.addEventListener('click',e=>{const c=e.target.closest('.cq');if(!c)return;
+  if(e.target.closest('.ok'))check(c);
+  if(e.target.closest('.sol')){const i=c.dataset.q;$('.fb',c).innerHTML=`<div class="fx">${esc(a.qs[i].x)}</div>`;$('input',c).disabled=true;$('.ok',c).disabled=true;e.target.closest('.sol').hidden=true;
+   if(first[i]==null){first[i]=false;ans++;if(ans===a.qs.length&&!el.dataset.ok){el.dataset.ok=1;$('.out',el).innerHTML=finish(a,Object.values(first).filter(Boolean).length/a.qs.length,cd())}}}});
+ el.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('.cq input')){e.preventDefault();check(e.target.closest('.cq'))}});
+};
+R.anag=(a,el)=>{
+ const res={};let n=0;
+ const mix=w=>{let s;do{s=shuf([...w]).join('')}while(s===w&&w.length>2);return s};
+ el.innerHTML=`<div class="an">${a.words.map((w,i)=>`<div class="aw" data-w="${i}"><p><b>${i+1}.</b> ${esc(w[1])} <span class="exp">(${w[0].length} lettres)</span></p><div class="slots">${[...w[0]].map(()=>'<span class="sl"></span>').join('')}</div><div class="tiles">${[...mix(w[0])].map((l,k)=>`<button class="tl" data-k="${k}" aria-label="Lettre ${l}">${l}</button>`).join('')}</div><div class="row"><button class="btn ghost small ef">Effacer</button><button class="btn ghost small pass">Voir le mot</button></div></div>`).join('')}</div><div class="out"></div>`;
+ const end=(box,i,ok)=>{res[i]=ok;n++;box.classList.add(ok?'good':'bad');$$('.tl',box).forEach(t=>t.disabled=true);$$('.row button',box).forEach(b=>b.disabled=true);
+  if(n===a.words.length)$('.out',el).innerHTML=finish(a,Object.values(res).filter(Boolean).length/a.words.length,a.words.filter((w,k)=>!res[k]).map(w=>'Mot non trouvé : '+w[0]))};
+ el.addEventListener('click',e=>{const box=e.target.closest('.aw');if(!box)return;const i=box.dataset.w,w=a.words[i][0],sl=$$('.sl',box);
+  const t=e.target.closest('.tl');
+  if(t&&!t.disabled){const s=sl.find(x=>!x.textContent);if(!s)return;s.textContent=t.textContent;s.classList.add('on');s.dataset.k=t.dataset.k;t.disabled=true;
+   if(sl.every(x=>x.textContent)){const g=sl.map(x=>x.textContent).join('');if(g===w)end(box,i,true);else{box.classList.add('shake');setTimeout(()=>{box.classList.remove('shake');sl.forEach(x=>{x.textContent='';x.classList.remove('on')});$$('.tl',box).forEach(x=>x.disabled=false)},450)}}}
+  if(e.target.closest('.ef')){sl.forEach(x=>{x.textContent='';x.classList.remove('on')});$$('.tl',box).forEach(x=>x.disabled=false)}
+  if(e.target.closest('.pass')){sl.forEach((x,k)=>{x.textContent=w[k];x.classList.add('on')});end(box,i,false)}});
+};
+R.ws=(a,el)=>{
+ const N=a.size||13;let seed=20261219;const rnd=()=>{seed=(seed*1103515245+12345)%2147483648;return seed/2147483648};
+ const D=[[1,0],[0,1],[1,1],[-1,0],[0,-1],[1,-1],[-1,1],[-1,-1]];
+ let G,place;
+ for(let tries=0;tries<50;tries++){G=Array.from({length:N},()=>Array(N).fill(''));place={};let okAll=true;
+  for(const w of [...a.words].sort((x,y)=>y.length-x.length)){let ok=false;
+   for(let k=0;k<400&&!ok;k++){const [dx,dy]=D[Math.floor(rnd()*(k<200?3:8))],x=Math.floor(rnd()*N),y=Math.floor(rnd()*N),ex=x+dx*(w.length-1),ey=y+dy*(w.length-1);
+    if(ex<0||ey<0||ex>=N||ey>=N)continue;let fit=true;for(let i=0;i<w.length;i++){const c=G[y+dy*i][x+dx*i];if(c&&c!==w[i]){fit=false;break}}
+    if(fit){for(let i=0;i<w.length;i++)G[y+dy*i][x+dx*i]=w[i];place[w]=[x,y,dx,dy];ok=true}}
+   if(!ok){okAll=false;break}}
+  if(okAll)break}
+ const AB='ABCDEFGHIJKLMNOPRSTUVE';for(let y=0;y<N;y++)for(let x=0;x<N;x++)if(!G[y][x])G[y][x]=AB[Math.floor(rnd()*AB.length)];
+ const found=new Set();let start=null,shown=false;
+ el.innerHTML=`<div class="wsw"><div class="grid" style="grid-template-columns:repeat(${N},minmax(0,1fr))">${G.map((r,y)=>r.map((c,x)=>`<button class="cell" data-x="${x}" data-y="${y}" aria-label="${c}, ligne ${y+1} colonne ${x+1}">${c}</button>`).join('')).join('')}</div>
+ <div><ul class="wl">${a.words.map(w=>`<li data-w="${w}">${w}</li>`).join('')}</ul><div class="row"><span class="cnt">0 / ${a.words.length} mots</span><button class="btn ghost small rev">Voir les solutions</button></div><div class="out"></div></div></div>`;
+ const cell=(x,y)=>$(`.cell[data-x="${x}"][data-y="${y}"]`,el);
+ const mark=w=>{const [x,y,dx,dy]=place[w];for(let i=0;i<w.length;i++)cell(x+dx*i,y+dy*i).classList.add('found');$(`li[data-w="${w}"]`,el).classList.add('f')};
+ const over=()=>{$('.out',el).innerHTML=finish(a,found.size/a.words.length,found.size<a.words.length?['Mots non trouvés : '+a.words.filter(w=>!found.has(w)).join(', ')]:[]);$('.rev',el).disabled=true};
+ el.addEventListener('click',e=>{const c=e.target.closest('.cell');
+  if(c&&!shown){const x=+c.dataset.x,y=+c.dataset.y;
+   if(!start){start=[x,y];c.classList.add('sel');return}
+   const [sx,sy]=start;cell(sx,sy).classList.remove('sel');start=null;const ddx=Math.sign(x-sx),ddy=Math.sign(y-sy),len=Math.max(Math.abs(x-sx),Math.abs(y-sy))+1;
+   if((x-sx!==0&&y-sy!==0&&Math.abs(x-sx)!==Math.abs(y-sy))||len<2){c.classList.add('shake');setTimeout(()=>c.classList.remove('shake'),400);return}
+   let s='';for(let i=0;i<len;i++)s+=G[sy+ddy*i][sx+ddx*i];const r=[...s].reverse().join('');
+   const w=a.words.find(w=>!found.has(w)&&(w===s||w===r));
+   if(w){found.add(w);place[w]=w===s?[sx,sy,ddx,ddy]:[x,y,-ddx,-ddy];mark(w);$('.cnt',el).textContent=`${found.size} / ${a.words.length} mots`;if(found.size===a.words.length)over()}
+   else{for(let i=0;i<len;i++){const k=cell(sx+ddx*i,sy+ddy*i);k.classList.add('shake','sel');setTimeout(()=>k.classList.remove('shake','sel'),450)}}}
+  if(e.target.closest('.rev')){shown=true;a.words.forEach(w=>{if(!found.has(w))mark(w)});over()}});
+};
+
+R.cw=(a,el)=>{
+ const L=a.cw,W=L.W,H=L.H,cell={},K=(x,y)=>x+','+y,nrm=v=>v.normalize('NFD').replace(/[̀-ͯ]/g,'').toUpperCase().replace(/[^A-Z]/g,'');
+ L.words.forEach((w,wi)=>{for(let i=0;i<w.w.length;i++){const x=w.d==='A'?w.x+i:w.x,y=w.d==='A'?w.y:w.y+i,k=K(x,y);(cell[k]=cell[k]||{c:w.w[i],ws:[]}).ws.push(wi);if(i===0)cell[k].n=w.n}});
+ let cw=null,checks=0,over=false;
+ const cl=d=>L.words.map((w,wi)=>w.d===d?`<li data-wi="${wi}"><b>${w.n}.</b> ${esc(w.c)} <span class="exp">(${w.w.length} lettres)</span></li>`:'').join('');
+ let g='';for(let y=0;y<H;y++)for(let x=0;x<W;x++){const c=cell[K(x,y)];g+=c?`<div class="cc">${c.n?`<span class="cn">${c.n}</span>`:''}<input data-x="${x}" data-y="${y}" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Case ligne ${y+1} colonne ${x+1}"></div>`:'<div class="cb"></div>'}
+ el.innerHTML=`<div class="cww"><div class="cwg" style="grid-template-columns:repeat(${W},minmax(0,1fr));max-width:${W*46}px">${g}</div>
+ <div class="cwc"><h4>Horizontalement →</h4><ol class="clu">${cl('A')}</ol><h4>Verticalement ↓</h4><ol class="clu">${cl('D')}</ol></div></div>
+ <div class="row"><button class="btn chk">Vérifier</button><button class="btn ghost sol">Voir la solution</button><span class="exp msg"></span></div><div class="out"></div>`;
+ const inp=(x,y)=>$(`input[data-x="${x}"][data-y="${y}"]`,el);
+ const cellsOf=wi=>{const w=L.words[wi];return [...w.w].map((_,i)=>w.d==='A'?[w.x+i,w.y]:[w.x,w.y+i])};
+ const hl=()=>{$$('.cc',el).forEach(c=>c.classList.remove('hl'));$$('.clu li',el).forEach(l=>l.classList.toggle('on',cw!=null&&+l.dataset.wi===cw));if(cw!=null)cellsOf(cw).forEach(([x,y])=>inp(x,y).parentElement.classList.add('hl'))};
+ const pick=(x,y,pref)=>{const ws=cell[K(x,y)].ws;const d=pref||(cw!=null?L.words[cw].d:'A');cw=ws.find(i=>L.words[i].d===d)??ws[0];hl()};
+ const step=(x,y,s)=>{if(cw==null)return;const cs=cellsOf(cw),i=cs.findIndex(([a,b])=>a===x&&b===y),n=cs[i+s];if(n)inp(n[0],n[1]).focus()};
+ el.addEventListener('focusin',e=>{const t=e.target.closest('.cwg input');if(t){const x=+t.dataset.x,y=+t.dataset.y;if(cw==null||!cellsOf(cw).some(([a,b])=>a===x&&b===y))pick(x,y);t.select()}});
+ el.addEventListener('click',e=>{const t=e.target.closest('.cwg input');if(t&&document.activeElement===t&&e.detail>0){const ws=cell[K(+t.dataset.x,+t.dataset.y)].ws;if(ws.length>1){cw=ws.find(i=>i!==cw);hl()}}
+  const li=e.target.closest('.clu li');if(li){cw=+li.dataset.wi;hl();const cs=cellsOf(cw),f=cs.find(([x,y])=>!inp(x,y).value)||cs[0];inp(f[0],f[1]).focus()}
+  if(e.target.closest('.chk'))check(false);if(e.target.closest('.sol'))check(true)});
+ el.addEventListener('input',e=>{const t=e.target.closest('.cwg input');if(!t)return;const v=nrm(t.value).slice(-1);t.value=v;t.parentElement.classList.remove('good','bad');if(v)step(+t.dataset.x,+t.dataset.y,1)});
+ el.addEventListener('keydown',e=>{const t=e.target.closest('.cwg input');if(!t)return;const x=+t.dataset.x,y=+t.dataset.y;
+  if(e.key==='Backspace'&&!t.value){e.preventDefault();step(x,y,-1);const p=document.activeElement;if(p&&p!==t&&p.matches('.cwg input'))p.value=''}
+  const mv={ArrowRight:[1,0,'A'],ArrowLeft:[-1,0,'A'],ArrowDown:[0,1,'D'],ArrowUp:[0,-1,'D']}[e.key];
+  if(mv){e.preventDefault();const n=inp(x+mv[0],y+mv[1]);if(n){n.focus();pick(x+mv[0],y+mv[1],mv[2])}}
+  if(e.key==='Enter'){e.preventDefault();check(false)}});
+ const check=reveal=>{if(over)return;checks++;let okW=0;const miss=[];
+  L.words.forEach((w,wi)=>{const good=cellsOf(wi).every(([x,y])=>inp(x,y).value===cell[K(x,y)].c);if(good)okW++;else miss.push(w.w)});
+  $$('.cwg input',el).forEach(i=>{const c=cell[K(+i.dataset.x,+i.dataset.y)].c;i.parentElement.classList.remove('good','bad');if(i.value)i.parentElement.classList.add(i.value===c?'good':'bad')});
+  if(reveal){over=true;$$('.cwg input',el).forEach(i=>{const c=cell[K(+i.dataset.x,+i.dataset.y)].c;if(i.value!==c){i.value=c;i.parentElement.classList.add('rev')}i.disabled=true});
+   $('.chk',el).disabled=$('.sol',el).disabled=true;$('.out',el).innerHTML=finish(a,okW/L.words.length,miss.map(m=>'Mot non trouvé : '+m));return}
+  if(okW===L.words.length){over=true;$$('.cwg input',el).forEach(i=>i.disabled=true);$('.chk',el).disabled=$('.sol',el).disabled=true;$('.msg',el).textContent='';$('.out',el).innerHTML=finish(a,Math.max(.6,1-.1*(checks-1)),checks>1?[`Grille réussie en ${checks} vérifications`]:[]);return}
+  $('.msg',el).textContent=`${okW} mot${okW>1?'s':''} juste${okW>1?'s':''} sur ${L.words.length}. Corrige les cases rouges et vérifie encore.`};
+};
+
+/* ======================== PAGES ======================== */
+const app=$('#app');
+function setC(e){document.documentElement.style.setProperty('--c',e?e.c:'#e5402a');document.documentElement.style.setProperty('--cs',e?e.cs:'light-dark(#fde9e5,#3a2220)')}
+$('#crumbs').innerHTML=`<button data-h="sommaire">Sommaire</button>`+ESC.map((e,i)=>`<button data-h="${e.id}">${i+1}. ${esc(e.name)}</button>`).join('')+`<button data-h="diplome">Diplôme et remise</button><button data-h="prof" class="pf">Espace enseignant</button>`;
+$('#crumbs').addEventListener('click',e=>{const b=e.target.closest('[data-h]');if(b)location.hash=b.dataset.h});
+const mats=()=>Object.keys(MAT).filter(m=>ESC.some(e=>e.mat===m));
+
+function home(){setC(null);
+ app.innerHTML=`<section class="som"><h2>Sommaire</h2><p class="hand">Une page par jour, et tout est révisé pour la rentrée !</p>
+ ${mats().map(m=>`${mats().length>1?`<h3 class="mh">${esc(MAT[m])}</h3>`:''}<ol class="toc">${ESC.map((e,i)=>e.mat!==m?'':(()=>{const n=e.acts.filter(a=>S.best[a.id]!=null).length,s=e.acts.reduce((t,a)=>t+starsOf(a.id),0);
+  return `<li><button data-go="${e.id}" style="--c:${e.c}"><span class="nb">${i+1}</span><span><b>${esc(e.name)}</b><small>${esc(e.comp.join(' · '))}</small></span><span class="r">${escDone(e)?'<span class="tamp">Fait !</span>':`<span class="meter" style="width:80px"><i style="width:${n/e.acts.length*100}%"></i></span>`}${n}/${e.acts.length} · ${s}&nbsp;★</span></button></li>`})()).join('')}</ol>`).join('')}
+ <ol class="toc"><li><button data-go="diplome" style="--c:#e0a800"><span class="nb">★</span><span><b>Mon diplôme et la remise de mon travail</b><small>Mon bilan, puis le fichier à déposer sur Digipad pour mon professeur</small></span><span class="r">${totStars()} / ${ALL.length*3}&nbsp;★</span></button></li></ol>
+ <div class="mode"><div class="post"><h3>Mode d’emploi</h3><ul><li>Lis d’abord l’encadré « Je retiens ».</li><li>Fais les exercices : la correction s’affiche tout de suite.</li><li>Chapitre terminé = corrigé complet débloqué.</li></ul></div>
+ <div class="post"><h3>Mon matériel</h3><ul><li>Une calculatrice.</li><li>Une feuille de brouillon pour poser tes calculs.</li><li>30 minutes par chapitre environ.</li></ul></div>
+ <div class="post"><h3>Rendre mon travail</h3><ul><li>Tes réponses sont gardées sur cet appareil : reprends toujours sur le même.</li><li>À la fin, va dans « Diplôme et remise » et télécharge ton fichier pour le déposer sur Digipad.</li></ul></div></div></section>
+ <span class="pgno">page 1</span>`;
+}
+function corBox(e){const left=e.acts.filter(a=>S.best[a.id]==null).length;
+ return left&&!prof?`<div class="corbox lock" id="corbox"><b>🔒 Corrigé du chapitre</b><span>Il se débloque quand tu as fait les ${e.acts.length} exercices. Encore ${left} exercice${left>1?'s':''} !</span></div>`
+ :`<div class="corbox" id="corbox"><b>Corrigé du chapitre</b><span>Toutes les bonnes réponses, avec tes erreurs à revoir.</span><button class="btn" data-go="corrige-${e.id}">Voir mon corrigé</button></div>`}
+function chapter(e){setC(e);const i=ESC.indexOf(e),n=e.acts.filter(a=>S.best[a.id]!=null).length;
+ app.innerHTML=`<section class="chh"><span class="tabk">${IC[e.icon]||IC.star}</span><div><p class="k">${esc(e.k)}${mats().length>1?' · '+esc(MAT[e.mat]):''}</p><h2>${esc(e.name)}</h2><p class="lead">${esc(e.ctx)}</p>
+  <div class="prg"><span class="meter"><i id="chm" style="width:${n/e.acts.length*100}%"></i></span><span id="chn">${n} / ${e.acts.length} exercices faits</span></div></div></section>
+ ${e.memo?`<section class="memo"><h3>${IC.bulb} Je retiens</h3><dl>${e.memo.map(m=>`<div><dt><mark>${esc(m[0])}</mark></dt><dd>${esc(m[1])}</dd></div>`).join('')}</dl></section>`:''}
+ ${e.acts.map((a,k)=>`<section class="ex" id="ex-${a.id}"><div class="exh" data-a="${a.id}"><span class="exn">Exercice ${k+1}</span><h3>${esc(a.n)}</h3><span class="fam">${TYP[a.t]} · ${esc(FAM[a.f])}</span><span class="sc">${stars(starsOf(a.id))}</span></div>
+  <p class="cons">${IC.pencil}<span>${esc(a.cons||(a.t==='quiz'?'Choisis la bonne réponse : la correction s’affiche tout de suite.':a.t==='calc'?'Pose ton calcul sur ton brouillon, écris le résultat et vérifie. Seul le premier essai compte pour les étoiles.':''))}</span></p><div class="bx" data-body="${k}"></div></section>`).join('')}
+ ${corBox(e)}
+ <div class="navm">${i>0?`<button class="btn ghost" data-go="${ESC[i-1].id}">← ${esc(ESC[i-1].name)}</button>`:'<button class="btn ghost" data-go="sommaire">← Sommaire</button>'}${i<ESC.length-1?`<button class="btn" data-go="${ESC[i+1].id}">Chapitre suivant : ${esc(ESC[i+1].name)} →</button>`:'<button class="btn" data-go="diplome">Diplôme et remise →</button>'}</div>
+ <span class="pgno">page ${i+2}</span>`;
+ e.acts.forEach((a,k)=>R[a.t](a,$(`[data-body="${k}"]`,app)));
+}
+
+/* ---------- corrigé ---------- */
+const ans=a=>{const n2=v=>(Math.round(v*100)/100).toLocaleString('fr-FR');
+ if(a.t==='flash')return `<ul class="cl">${a.cards.map(c=>`<li><b>${esc(c[0])}</b> : ${esc(c[1])}</li>`).join('')}</ul>`;
+ if(a.t==='match')return `<ul class="cl">${a.pairs.map(p=>`<li><b>${esc(p[0])}</b> → ${esc(p[1])}</li>`).join('')}</ul>`;
+ if(a.t==='sort')return `<ul class="cl">${a.items.map(it=>`<li>${esc(it[0])} → <b>${esc(a.bins[it[1]])}</b></li>`).join('')}</ul>${a.e?`<p class="exp">${esc(a.e)}</p>`:''}`;
+ if(a.t==='order')return `<ol class="cl">${a.items.map(t=>`<li>${esc(t)}</li>`).join('')}</ol>${a.e?`<p class="exp">${esc(a.e)}</p>`:''}`;
+ if(a.t==='quiz')return `<ol class="cl">${a.qs.map(q=>`<li>${esc(q.q)}<br><b>${esc(q.o[q.a])}</b> <span class="exp">${esc(q.e)}</span></li>`).join('')}</ol>`;
+ if(a.t==='calc')return `${a.fx?`<div class="fbox"><b>${IC.calc} Les formules utiles</b><ul>${a.fx.map(f=>`<li>${esc(f)}</li>`).join('')}</ul></div>`:''}<ol class="cl">${a.qs.map(q=>`<li>${esc(q.q)}<br><b>${n2(q.a)} ${esc(q.u)}</b> <span class="fx">${esc(q.x)}</span></li>`).join('')}</ol>`;
+ if(a.t==='anag')return `<ul class="cl">${a.words.map(w=>`<li><b>${esc(w[0])}</b> : ${esc(w[1])}</li>`).join('')}</ul>`;
+ if(a.t==='ws')return `<p>${a.words.map(esc).join(' · ')}</p>`;
+ if(a.t==='cw')return `<ul class="cl">${a.cw.words.map(w=>`<li><b>${w.n}${w.d==='A'?' →':' ↓'} ${esc(w.w)}</b> : ${esc(w.c)}</li>`).join('')}</ul>`;return ''};
+function corrige(e){setC(e);
+ if(!escDone(e)&&!prof){app.innerHTML=`<section class="chh"><span class="tabk">${IC[e.icon]||IC.star}</span><div><p class="k">Corrigé</p><h2>${esc(e.name)}</h2></div></section>${corBox(e)}<div class="navm"><button class="btn" data-go="${e.id}">← Retour au chapitre</button></div>`;return}
+ app.innerHTML=`<section class="chh"><span class="tabk">${IC[e.icon]||IC.star}</span><div><p class="k">${esc(e.k)} · Corrigé</p><h2>${esc(e.name)}</h2><p class="lead">${prof?'Corrigé complet (vue enseignant).':'Compare avec ce que tu as fait. Les encadrés roses montrent tes erreurs à retravailler.'}</p></div></section>
+ ${e.acts.map((a,k)=>{const d=S.det[a.id];return `<section class="ex"><div class="exh"><span class="exn">Exercice ${k+1}</span><h3>${esc(a.n)}</h3>${prof?'':`<span class="sc">${stars(starsOf(a.id))} <b>${S.best[a.id]==null?'—':Math.round(S.best[a.id]*100)+' %'}</b></span>`}</div>
+  ${!prof&&d&&d.d&&d.d.length?`<div class="errs"><b>Mes erreurs à retravailler</b><ul>${d.d.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}<div class="bx">${ans(a)}</div></section>`}).join('')}
+ <div class="navm"><button class="btn ghost" data-go="${e.id}">← Retour au chapitre</button><button class="btn" data-go="${prof?'prof':'diplome'}">${prof?'Espace enseignant':'Diplôme et remise'} →</button></div>`;
+}
+app.addEventListener('click',ev=>{const rd=ev.target.closest('[data-redo]');if(rd){const a=ALL.find(x=>x.id===rd.dataset.redo),old=rd.closest('.bx'),nb=old.cloneNode(false);nb.removeAttribute('data-ok');nb.removeAttribute('data-checked');old.replaceWith(nb);R[a.t](a,nb);nb.closest('.ex').scrollIntoView({behavior:RM?'auto':'smooth',block:'start'});return}
+ const g=ev.target.closest('[data-go]');if(g){location.hash=g.dataset.go;return}
+ if(ev.target.closest('.cp'))copy();if(ev.target.closest('.dl'))rendre(true);if(ev.target.closest('.cpw'))rendre(false)});
+
+/* ---------- diplôme et remise ---------- */
+function famScores(best){const o={};Object.keys(FAM).forEach(k=>{const l=ALL.filter(a=>a.f===k),d=l.filter(a=>best[a.id]!=null);o[k]={p:d.length?d.reduce((s,a)=>s+best[a.id],0)/d.length:null,d:d.length,n:l.length}});return o}
+function mention(){const r=totStars()/(ALL.length*3);return r>=.85?'Équipier expert':r>=.65?'Équipier confirmé':r>=.4?'Équipier en progrès':'Apprenti équipier'}
+function diplome(){setC(null);const fs=famScores(S.best),t=totStars(),left=ALL.filter(a=>S.best[a.id]==null).length;
+ app.innerHTML=`<section class="dip"><p style="font-weight:800;color:var(--mut);margin:0">Lycée Jean Hanzelet · 1CAP EPC · Cahier de vacances de Noël</p><h2>Diplôme de révisions</h2>
+ <p class="hand" style="font-size:22px;margin:10px 0 0">décerné à</p><div class="nm">${esc(S.nom||'ton prénom')}</div>
+ <span class="men">${esc(mention())} · ${t} / ${ALL.length*3} ★</span>
+ ${left?`<p class="exp" style="margin-top:12px">Encore ${left} exercice${left>1?'s':''} à faire pour compléter ton cahier.</p>`:''}
+ <div class="stamps">${ESC.map(e=>`<span class="sp ${escDone(e)?'on':''}" style="--c:${e.c}">${esc(e.name)}</span>`).join('')}</div>
+ <div class="bars">${Object.keys(FAM).map(k=>`<div class="bar"><span>${esc(FAM[k])}</span><span class="t"><i data-w="${fs[k].p==null?0:Math.round(fs[k].p*100)}" style="background:${FAMC[k]}"></i></span><span>${fs[k].p==null?'—':Math.round(fs[k].p*100)+' %'}</span></div>`).join('')}</div>
+ <p class="sig">Mme Marie Frison<br><span>Professeure · Lycée Jean Hanzelet</span></p><div class="row" style="justify-content:center"><button class="btn ghost cp">Copier mon bilan</button></div><p class="exp" id="cpm"></p></section>
+ <section class="remise"><h2>Rendre mon travail</h2>
+ <ol class="how2"><li>Vérifie ton prénom et ton nom, et ta classe.</li><li>Clique sur « Télécharger mon travail » : un fichier à ton nom s’enregistre.</li><li>Dépose ce fichier sur Digipad, dans le dossier indiqué par ton professeur.</li><li>Tu peux continuer et rendre à nouveau : ton professeur garde le fichier le plus récent.</li></ol>
+ <div class="fields"><label>Prénom et nom<input id="rnom" type="text" maxlength="60" value="${esc(S.nom)}" placeholder="Ex. : Inès Martin"></label><label>Classe<input id="rcl" type="text" maxlength="20" value="${esc(S.classe)}"></label></div>
+ <div class="row"><button class="btn dl">Télécharger mon travail</button><button class="btn ghost cpw">Copier mon travail</button></div>
+ <p class="exp" id="rmsg">${ALL.length-left} exercice${ALL.length-left>1?'s':''} fait${ALL.length-left>1?'s':''} sur ${ALL.length}. Si le téléchargement ne marche pas, clique sur « Copier mon travail » et colle le texte dans une note Digipad.</p></section>`;
+ $('#rnom').addEventListener('input',e=>{S.nom=e.target.value.slice(0,60);nom.value=S.nom;save()});$('#rcl').addEventListener('input',e=>{S.classe=e.target.value.slice(0,20);save()});
+ requestAnimationFrame(()=>$$('.bar i',app).forEach(i=>i.style.width=i.dataset.w+'%'));
+ if(!left)confetti();
+}
+function payload(){const res={};ALL.forEach(a=>{if(S.best[a.id]!=null)res[a.id]={p:Math.round(S.best[a.id]*1000)/1000,n:(S.det[a.id]||{}).n||1,d:(S.det[a.id]||{}).d||[]}});
+ const o={app:'cahier-1cap',v:2,nom:S.nom.trim(),classe:S.classe.trim(),date:new Date().toLocaleString('fr-FR'),ts:Date.now(),res};o.h=hsh(SEL+JSON.stringify([o.nom,o.classe,o.ts,o.res]));return o}
+async function rendre(file){const m=$('#rmsg');if(!S.nom.trim()){m.textContent='Écris d’abord ton prénom et ton nom.';$('#rnom').focus();return}
+ const o=payload(),txt=JSON.stringify(o);
+ if(file){try{const u=URL.createObjectURL(new Blob([txt],{type:'application/json'})),l=document.createElement('a');l.href=u;l.download=`Cahier-vacances_${slug(o.nom)}.json`;document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);
+  m.textContent=`Fichier « Cahier-vacances_${slug(o.nom)}.json » téléchargé. Dépose-le sur Digipad. Si rien ne s’est téléchargé, utilise « Copier mon travail ».`}catch(e){m.textContent='Téléchargement impossible ici : utilise « Copier mon travail ».'}}
+ else{try{await navigator.clipboard.writeText(txt);m.textContent='Travail copié ! Colle-le dans une note Digipad, dans le dossier indiqué par ton professeur.'}catch(e){m.textContent='Copie impossible sur cet appareil : demande à ton professeur.'}}}
+async function copy(){const fs=famScores(S.best);
+ const txt=[`Cahier de vacances 1CAP – ${S.nom||'(prénom)'}`,`Lycée Jean Hanzelet · Mme Marie Frison`,`Date : ${new Date().toLocaleDateString('fr-FR')}`,`Étoiles : ${totStars()} / ${ALL.length*3} · Mention : ${mention()}`,'',
+  ...ESC.map((e,i)=>`Chapitre ${i+1} – ${e.name} : ${e.acts.filter(a=>S.best[a.id]!=null).length}/${e.acts.length} exercices, ${e.acts.reduce((s,a)=>s+starsOf(a.id),0)} étoiles${escDone(e)?' (terminé)':''}`),'',
+  'Par compétence :',...Object.keys(FAM).map(k=>`- ${FAM[k]} : ${fs[k].p==null?'non commencé':Math.round(fs[k].p*100)+' % ('+fs[k].d+'/'+fs[k].n+' exercices)'}`)].join('\n');
+ try{await navigator.clipboard.writeText(txt);$('#cpm').textContent='Bilan copié !'}catch(e){$('#cpm').textContent='La copie n’est pas possible sur cet appareil : fais une capture d’écran de ton diplôme.'}}
+
+/* ======================== ESPACE ENSEIGNANT ======================== */
+/* Code enseignant : seule son empreinte est écrite ici. Pour le changer, demandez une nouvelle empreinte. */
+const PROF_H='xsiq80';
+const PK='cahier-1cap-prof';
+let PR={r:{}};try{const x=JSON.parse(localStorage.getItem(PK)||'null');if(x&&x.r)PR=x}catch(e){}
+const psave=()=>{try{localStorage.setItem(PK,JSON.stringify(PR))}catch(e){}};
+let pm='pro',pdet=null;
+const col=p=>p==null?'var(--soft)':p>=.8?'#2e9e63':p>=.6?'#8cc152':p>=.4?'#f2b70c':'#e5533d';
+const pct=p=>p==null?'—':Math.round(p*100)+' %';
+function parseR(t){t=String(t||'').trim();const i=t.indexOf('{'),j=t.lastIndexOf('}');if(i<0||j<i)return null;
+ try{const o=JSON.parse(t.slice(i,j+1));if(!o||o.app!=='cahier-1cap'||typeof o.res!=='object')return null;
+  const res={};for(const k in o.res){const v=o.res[k];if(ALL.some(a=>a.id===k)&&v&&typeof v.p==='number')res[k]={p:Math.max(0,Math.min(1,v.p)),n:+v.n||1,d:Array.isArray(v.d)?v.d.slice(0,12).map(x=>String(x).slice(0,220)):[]}}
+  return {nom:String(o.nom||'Sans nom').slice(0,60),classe:String(o.classe||'').slice(0,20),date:String(o.date||'').slice(0,30),ts:+o.ts||0,res,ok:o.h===hsh(SEL+JSON.stringify([o.nom,o.classe,o.ts,o.res]))}}catch(e){return null}}
+function addR(o){const k=slug(o.nom).toLowerCase()+'|'+slug(o.classe).toLowerCase(),old=PR.r[k];if(!old||o.ts>=old.ts)PR.r[k]=o;psave()}
+function noteOf(r,m){const l=ALL.filter(a=>ESC.find(e=>e.acts.includes(a)).mat===m);return l.reduce((s,a)=>s+(r.res[a.id]?r.res[a.id].p:0),0)/l.length*20}
+function profPage(){setC(null);
+ if(!prof){app.innerHTML=`<section class="som"><h2>Espace enseignant</h2><p class="hand">Réservé aux professeurs.</p><div class="fields" style="max-width:420px"><label>Code enseignant<input id="pcode" type="password" autocomplete="off"></label></div><div class="row"><button class="btn" id="pgo">Entrer</button></div><p class="exp" id="pmsg"></p></section>`;
+  const go=()=>{if(hsh(SEL+$('#pcode').value.trim())===PROF_H){prof=true;try{sessionStorage.setItem('cahier-prof-cap','1')}catch(e){}profPage()}else{$('#pmsg').textContent='Code incorrect.';$('#pcode').classList.add('shake');setTimeout(()=>{const x=$('#pcode');if(x)x.classList.remove('shake')},400)}};
+  $('#pgo').addEventListener('click',go);$('#pcode').addEventListener('keydown',e=>{if(e.key==='Enter')go()});return}
+ const R0=Object.values(PR.r).sort((a,b)=>a.classe.localeCompare(b.classe)||a.nom.localeCompare(b.nom));
+ const ch=ESC.filter(e=>e.mat===pm),acts=ch.flatMap(e=>e.acts);
+ const chP=(r,e)=>{const d=e.acts.filter(a=>r.res[a.id]);return d.length?d.reduce((s,a)=>s+r.res[a.id].p,0)/d.length:null};
+ const famP=(r,f)=>{const l=acts.filter(a=>a.f===f&&r.res[a.id]);return l.length?l.reduce((s,a)=>s+r.res[a.id].p,0)/l.length:null};
+ const fams=Object.keys(FAM).filter(f=>acts.some(a=>a.f===f));
+ const exS=acts.map(a=>{const l=R0.filter(r=>r.res[a.id]);const errs={};l.forEach(r=>(r.res[a.id].d||[]).forEach(x=>{const k=x.replace(/\s*\(attendu.*$/,'').slice(0,120);errs[k]=(errs[k]||0)+1}));return{a,e:ESC.find(e=>e.acts.includes(a)),n:l.length,p:l.length?l.reduce((s,r)=>s+r.res[a.id].p,0)/l.length:null,top:Object.entries(errs).sort((x,y)=>y[1]-x[1]).slice(0,3)}}).filter(x=>x.n).sort((x,y)=>x.p-y.p).slice(0,6);
+ app.innerHTML=`<section class="pfh"><h2>Espace enseignant</h2><p class="lead">Importez les fichiers déposés par les élèves sur Digipad : la correction et la note sont calculées automatiquement. Les données restent sur cet ordinateur.</p>
+ <div class="mtabs">${mats().map(m=>`<button data-m="${m}" aria-pressed="${m===pm}">${esc(MAT[m])}</button>`).join('')}</div></section>
+ <section class="pbox"><h3>1. Récupérer les travaux</h3><div class="row"><label class="btn up">Importer des fichiers<input type="file" id="pimp" accept=".json,.txt" multiple hidden></label><button class="btn ghost" id="ppt">Coller un travail copié</button></div>
+  <div id="ppa" hidden><textarea id="ptx" rows="4" placeholder="Collez ici le texte copié par l’élève"></textarea><div class="row"><button class="btn small" id="pok">Ajouter ce travail</button></div></div><p class="exp" id="pim">${R0.length} ${R0.length>1?'travaux reçus':'travail reçu'}.</p></section>
+ ${R0.length?`<section class="pbox"><h3>2. Notes de la classe · ${esc(MAT[pm])}</h3><div class="scroll"><table class="pt"><thead><tr><th>Élève</th><th>Classe</th><th>Rendu le</th>${ch.map(e=>`<th title="${esc(e.name)}">Ch. ${ESC.indexOf(e)+1}</th>`).join('')}<th>Faits</th><th>Note /20</th><th></th></tr></thead><tbody>
+  ${R0.map(r=>{const k=Object.keys(PR.r).find(x=>PR.r[x]===r),nd=acts.filter(a=>r.res[a.id]).length;return `<tr><td><b>${esc(r.nom)}</b>${r.ok?'':' <span class="warn" title="Le fichier semble avoir été modifié à la main">⚠ modifié ?</span>'}</td><td>${esc(r.classe)}</td><td>${esc(r.date)}</td>${ch.map(e=>{const p=chP(r,e);return `<td class="hc" style="--h:${col(p)}">${pct(p)}</td>`}).join('')}<td>${nd}/${acts.length}</td><td><b>${fr(noteOf(r,pm))}</b></td><td><button class="btn ghost small" data-det="${esc(k)}">Détail</button></td></tr>`}).join('')}</tbody></table></div>
+  <p class="exp">Note = moyenne de tous les exercices de la matière ramenée sur 20. Un exercice non fait compte 0. Couleurs : <span class="lg" style="--h:#2e9e63">80 % et +</span> <span class="lg" style="--h:#8cc152">60 – 79 %</span> <span class="lg" style="--h:#f2b70c">40 – 59 %</span> <span class="lg" style="--h:#e5533d">moins de 40 %</span></p>
+  <div class="row"><button class="btn" id="pcsv">Télécharger les notes (Excel)</button><button class="btn ghost" id="pcp">Copier les notes</button><span class="exp" id="pcm"></span></div></section>
+ <section class="pbox"><h3>3. Lacunes par compétence</h3><p class="exp">Taux de réussite moyen de chaque élève sur les exercices faits, par compétence.</p><div class="scroll"><table class="pt"><thead><tr><th>Élève</th>${fams.map(f=>`<th>${esc(FAM[f])}</th>`).join('')}<th>À retravailler en priorité</th></tr></thead><tbody>
+  ${R0.map(r=>{const ps=fams.map(f=>[f,famP(r,f)]);const low=ps.filter(x=>x[1]!=null&&x[1]<.6).sort((a,b)=>a[1]-b[1]);return `<tr><td><b>${esc(r.nom)}</b></td>${ps.map(x=>`<td class="hc" style="--h:${col(x[1])}">${pct(x[1])}</td>`).join('')}<td>${low.length?low.map(x=>esc(FAM[x[0]])).join(', '):'<span class="exp">Rien d’alarmant</span>'}</td></tr>`}).join('')}
+  <tr class="avg"><td><b>Moyenne de la classe</b></td>${fams.map(f=>{const l=R0.map(r=>famP(r,f)).filter(x=>x!=null);const p=l.length?l.reduce((s,x)=>s+x,0)/l.length:null;return `<td class="hc" style="--h:${col(p)}">${pct(p)}</td>`}).join('')}<td></td></tr></tbody></table></div></section>
+ <section class="pbox"><h3>4. Les exercices les moins réussis par la classe</h3>${exS.length?`<ol class="worst">${exS.map(x=>`<li><b>Ch. ${ESC.indexOf(x.e)+1} · ${esc(x.a.n)}</b> <span class="hc pill" style="--h:${col(x.p)}">${pct(x.p)}</span> <span class="exp">(${x.n} élève${x.n>1?'s':''})</span>${x.top.length?`<ul>${x.top.map(t=>`<li>${esc(t[0])} <span class="exp">— ${t[1]} élève${t[1]>1?'s':''}</span></li>`).join('')}</ul>`:''}</li>`).join('')}</ol>`:'<p class="exp">Pas encore de données.</p>'}</section>
+ <div id="pdet"></div>
+ <section class="pbox"><h3>Gestion</h3><div class="row"><button class="btn ghost" id="pclr">Effacer tous les travaux importés</button><span class="exp" id="pcl"></span></div></section>`:''}
+ <section class="pbox"><h3>Corrigés complets</h3><div class="row">${ch.map(e=>`<button class="btn ghost small" data-go="corrige-${e.id}">Ch. ${ESC.indexOf(e)+1} · ${esc(e.name)}</button>`).join('')}</div><div class="row"><button class="btn ghost small" id="pout">Fermer l’espace enseignant</button></div></section>`;
+ if(pdet&&PR.r[pdet])showDet(pdet);
+}
+function showDet(k){const r=PR.r[k];pdet=k;const box=$('#pdet');if(!box||!r)return;
+ box.innerHTML=`<section class="pbox det"><h3>Détail · ${esc(r.nom)} <span class="exp">(${esc(r.classe)}, rendu le ${esc(r.date)})</span></h3><p><b>Note : ${fr(noteOf(r,pm))} / 20</b> en ${esc(MAT[pm])}</p>
+ ${ESC.filter(e=>e.mat===pm).map(e=>`<h4>Ch. ${ESC.indexOf(e)+1} · ${esc(e.name)}</h4><div class="scroll"><table class="pt"><thead><tr><th>Exercice</th><th>Réussite</th><th>Essais</th><th>Erreurs à retravailler</th></tr></thead><tbody>${e.acts.map((a,i)=>{const x=r.res[a.id];return `<tr><td>${i+1}. ${esc(a.n)}</td><td class="hc" style="--h:${col(x?x.p:null)}">${x?pct(x.p):'non fait'}</td><td>${x?x.n:''}</td><td>${x&&x.d.length?`<ul class="dl2">${x.d.map(d=>`<li>${esc(d)}</li>`).join('')}</ul>`:x?'<span class="exp">Aucune</span>':''}</td></tr>`}).join('')}</tbody></table></div>`).join('')}
+ <div class="row"><button class="btn ghost small" id="pdc">Fermer le détail</button><button class="btn ghost small" data-del="${esc(k)}">Supprimer ce travail</button></div></section>`;
+ box.scrollIntoView({behavior:RM?'auto':'smooth',block:'start'})}
+function csv(sep){const ch=ESC.filter(e=>e.mat===pm);const rows=[['Élève','Classe','Rendu le',...ch.map(e=>'Ch. '+(ESC.indexOf(e)+1)+' '+e.name+' (%)'),'Exercices faits','Note /20']];
+ Object.values(PR.r).sort((a,b)=>a.nom.localeCompare(b.nom)).forEach(r=>{const acts=ch.flatMap(e=>e.acts);rows.push([r.nom,r.classe,r.date,...ch.map(e=>{const d=e.acts.filter(a=>r.res[a.id]);return d.length?Math.round(d.reduce((s,a)=>s+r.res[a.id].p,0)/d.length*100):''}),acts.filter(a=>r.res[a.id]).length+'/'+acts.length,fr(noteOf(r,pm))])});
+ return rows.map(r=>r.map(c=>sep===';'?'"'+String(c).replace(/"/g,'""')+'"':String(c)).join(sep)).join('\r\n')}
+app.addEventListener('click',async ev=>{if(!prof)return;const t=ev.target;
+ const m=t.closest('[data-m]');if(m){pm=m.dataset.m;pdet=null;profPage();return}
+ const d=t.closest('[data-det]');if(d){showDet(d.dataset.det);return}
+ const dl=t.closest('[data-del]');if(dl){if(dl.dataset.sure!=='1'){dl.dataset.sure='1';dl.textContent='Cliquer encore pour confirmer';return}delete PR.r[dl.dataset.del];psave();pdet=null;profPage();return}
+ if(t.closest('#pdc')){pdet=null;$('#pdet').innerHTML='';return}
+ if(t.closest('#ppt')){$('#ppa').hidden=!$('#ppa').hidden;return}
+ if(t.closest('#pok')){const o=parseR($('#ptx').value);if(o){addR(o);profPage();$('#pim').textContent=`Travail de ${o.nom} ajouté.`}else $('#pim').textContent='Texte non reconnu : demandez à l’élève d’utiliser « Copier mon travail ».';return}
+ if(t.closest('#pcsv')){try{const u=URL.createObjectURL(new Blob(['﻿'+csv(';')],{type:'text/csv'})),l=document.createElement('a');l.href=u;l.download=`Notes_cahier_${slug(MAT[pm])}.csv`;document.body.appendChild(l);l.click();l.remove();$('#pcm').textContent='Fichier téléchargé (s’ouvre dans Excel).'}catch(e){$('#pcm').textContent='Téléchargement impossible : utilisez « Copier les notes ».'}return}
+ if(t.closest('#pcp')){try{await navigator.clipboard.writeText(csv('\t'));$('#pcm').textContent='Notes copiées : collez-les dans Excel.'}catch(e){$('#pcm').textContent='Copie impossible.'}return}
+ const c=t.closest('#pclr');if(c){if(c.dataset.sure!=='1'){c.dataset.sure='1';c.textContent='Cliquer encore pour tout effacer';return}PR={r:{}};psave();pdet=null;profPage();return}
+ if(t.closest('#pout')){prof=false;try{sessionStorage.removeItem('cahier-prof-cap')}catch(e){}location.hash='sommaire'}});
+app.addEventListener('change',async ev=>{if(ev.target.id!=='pimp')return;let n=0,bad=0;
+ for(const f of ev.target.files){const o=parseR(await f.text().catch(()=>''));if(o){addR(o);n++}else bad++}
+ profPage();$('#pim').textContent=`${n} ${n>1?'travaux importés':'travail importé'}`+(bad?`, ${bad} fichier${bad>1?'s':''} non reconnu${bad>1?'s':''}`:'')+'.'});
+
+function route(){const h=location.hash.slice(1);$$('#crumbs button').forEach(b=>b.setAttribute('aria-current',b.dataset.h===(h||'sommaire')||(h.startsWith('corrige-')&&b.dataset.h===h.slice(8))));
+ const e=ESC.find(x=>x.id===h),c=h.startsWith('corrige-')&&ESC.find(x=>x.id===h.slice(8));
+ if(e)chapter(e);else if(c)corrige(c);else if(h==='diplome')diplome();else if(h==='prof')profPage();else home();
+ if(h&&h!=='sommaire'){const y=$('.desk').getBoundingClientRect().top+scrollY-6;scrollTo({top:y,behavior:RM?'auto':'smooth'})}}
+addEventListener('hashchange',route);
+drawCover();$('#tot').textContent=totStars();route();
+}
+</script>
+</body>
+</html>
